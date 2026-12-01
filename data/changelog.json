@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-01",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "name": "Gemma 4 26B A4B (Reasoning)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "blended",
+            "from": 0.151,
+            "to": 0.143
+          },
+          {
+            "field": "input",
+            "from": 0.095,
+            "to": 0.09
+          },
+          {
+            "field": "output",
+            "from": 0.32,
+            "to": 0.3
+          },
+          {
+            "field": "cost/task",
+            "from": 0.1927,
+            "to": 0.1576
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "added": [
       {

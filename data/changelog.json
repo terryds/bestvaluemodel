@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-02",
+    "added": [
+      {
+        "name": "Amazon Ergo",
+        "creator": "Amazon",
+        "index": 38,
+        "blended": 1.5
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "name": "Nemotron 3.5 Super VL",
+        "creator": "NVIDIA",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.5453,
+            "to": 0.5088
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "added": [],
     "removed": [],

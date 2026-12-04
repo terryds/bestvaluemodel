@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-03T07:14:22.534Z",
+  "fetched_at": "2026-12-04T07:54:27.490Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5,
   "attribution": "Data from Artificial Analysis (https://artificialanalysis.ai/). Attribution required.",
-  "count": 142,
+  "count": 145,
   "models": [
     {
       "id": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
@@ -16,8 +16,8 @@
       "input": 0.1,
       "output": 0.3,
       "task": 0.45,
-      "tps": 177,
-      "ttft": 1.6,
+      "tps": 173,
+      "ttft": 1.59,
       "url": "https://artificialanalysis.ai/models/agnes-2-5-pro-theta"
     },
     {
@@ -30,8 +30,8 @@
       "input": 1,
       "output": 3,
       "task": 1.67,
-      "tps": 385,
-      "ttft": 28.25,
+      "tps": 383,
+      "ttft": 29.84,
       "url": "https://artificialanalysis.ai/models/amazon-ergo"
     },
     {
@@ -44,8 +44,8 @@
       "input": 0.3,
       "output": 3,
       "task": 0.76,
-      "tps": 174,
-      "ttft": 1.29,
+      "tps": 168,
+      "ttft": 1.26,
       "url": "https://artificialanalysis.ai/models/apodex-1-1"
     },
     {
@@ -58,7 +58,7 @@
       "input": 0.4,
       "output": 1.2,
       "task": 0.28,
-      "tps": 410,
+      "tps": 375,
       "ttft": 0.53,
       "url": "https://artificialanalysis.ai/models/reflection-beam"
     },
@@ -73,7 +73,7 @@
       "output": 5,
       "task": 0.53,
       "tps": 88,
-      "ttft": 19.96,
+      "ttft": 19.81,
       "url": "https://artificialanalysis.ai/models/claude-4-5-haiku-reasoning"
     },
     {
@@ -86,8 +86,8 @@
       "input": 10,
       "output": 50,
       "task": 7.54,
-      "tps": 56,
-      "ttft": 11.36,
+      "tps": 53,
+      "ttft": 16.2,
       "url": "https://artificialanalysis.ai/models/claude-fable-5-1-high"
     },
     {
@@ -100,8 +100,8 @@
       "input": 10,
       "output": 50,
       "task": 4.47,
-      "tps": 56,
-      "ttft": 2.36,
+      "tps": 52,
+      "ttft": 2.41,
       "url": "https://artificialanalysis.ai/models/claude-fable-5-1-low"
     },
     {
@@ -114,8 +114,8 @@
       "input": 10,
       "output": 50,
       "task": 12.99,
-      "tps": 70,
-      "ttft": 228.31,
+      "tps": 67,
+      "ttft": 261.76,
       "url": "https://artificialanalysis.ai/models/claude-fable-5-1"
     },
     {
@@ -128,8 +128,8 @@
       "input": 10,
       "output": 50,
       "task": 5.56,
-      "tps": 54,
-      "ttft": 4.22,
+      "tps": 52,
+      "ttft": 9.96,
       "url": "https://artificialanalysis.ai/models/claude-fable-5-1-medium"
     },
     {
@@ -143,7 +143,7 @@
       "output": 50,
       "task": 10.85,
       "tps": 57,
-      "ttft": 66.69,
+      "ttft": 88.74,
       "url": "https://artificialanalysis.ai/models/claude-fable-5-1-xhigh"
     },
     {
@@ -157,7 +157,7 @@
       "output": 40,
       "task": 9.08,
       "tps": 73,
-      "ttft": 23.59,
+      "ttft": 35.39,
       "url": "https://artificialanalysis.ai/models/claude-fable-5-2-high"
     },
     {
@@ -170,8 +170,8 @@
       "input": 8,
       "output": 40,
       "task": 3.1,
-      "tps": 76,
-      "ttft": 3.35,
+      "tps": 75,
+      "ttft": 9.36,
       "url": "https://artificialanalysis.ai/models/claude-fable-5-2-low"
     },
     {
@@ -184,8 +184,8 @@
       "input": 8,
       "output": 40,
       "task": 26.54,
-      "tps": 96,
-      "ttft": 232.15,
+      "tps": 95,
+      "ttft": 245.44,
       "url": "https://artificialanalysis.ai/models/claude-fable-5-2"
     },
     {
@@ -198,8 +198,8 @@
       "input": 8,
       "output": 40,
       "task": 3.8,
-      "tps": 75,
-      "ttft": 8.74,
+      "tps": 73,
+      "ttft": 14.93,
       "url": "https://artificialanalysis.ai/models/claude-fable-5-2-medium"
     },
     {
@@ -212,8 +212,8 @@
       "input": 8,
       "output": 40,
       "task": 14.83,
-      "tps": 81,
-      "ttft": 87.21,
+      "tps": 78,
+      "ttft": 104,
       "url": "https://artificialanalysis.ai/models/claude-fable-5-2-xhigh"
     },
     {
@@ -227,7 +227,7 @@
       "output": 0.5,
       "task": 0.16,
       "tps": 159,
-      "ttft": 22.17,
+      "ttft": 27.66,
       "url": "https://artificialanalysis.ai/models/claude-haiku-5-5-high"
     },
     {
@@ -240,8 +240,8 @@
       "input": 0.1,
       "output": 0.5,
       "task": 0.0438,
-      "tps": 145,
-      "ttft": 6.94,
+      "tps": 143,
+      "ttft": 7.65,
       "url": "https://artificialanalysis.ai/models/claude-haiku-5-5-low"
     },
     {
@@ -254,8 +254,8 @@
       "input": 0.1,
       "output": 0.5,
       "task": 0.41,
-      "tps": 229,
-      "ttft": 307.02,
+      "tps": 231,
+      "ttft": 349.84,
       "url": "https://artificialanalysis.ai/models/claude-haiku-5-5"
     },
     {
@@ -268,8 +268,8 @@
       "input": 0.1,
       "output": 0.5,
       "task": 0.0918,
-      "tps": 144,
-      "ttft": 8.85,
+      "tps": 146,
+      "ttft": 10.76,
       "url": "https://artificialanalysis.ai/models/claude-haiku-5-5-medium"
     },
     {
@@ -282,8 +282,8 @@
       "input": 0.1,
       "output": 0.5,
       "task": 0.25,
-      "tps": 176,
-      "ttft": 77.08,
+      "tps": 177,
+      "ttft": 79.84,
       "url": "https://artificialanalysis.ai/models/claude-haiku-5-5-xhigh"
     },
     {
@@ -297,7 +297,7 @@
       "output": 25,
       "task": 11.82,
       "tps": 50,
-      "ttft": 42.39,
+      "ttft": 68.76,
       "url": "https://artificialanalysis.ai/models/claude-opus-5"
     },
     {
@@ -310,8 +310,8 @@
       "input": 4,
       "output": 20,
       "task": 3.46,
-      "tps": 75,
-      "ttft": 35.11,
+      "tps": 74,
+      "ttft": 46.38,
       "url": "https://artificialanalysis.ai/models/claude-opus-5-5-high"
     },
     {
@@ -324,8 +324,8 @@
       "input": 4,
       "output": 20,
       "task": 0.98,
-      "tps": 76,
-      "ttft": 4.31,
+      "tps": 73,
+      "ttft": 7.51,
       "url": "https://artificialanalysis.ai/models/claude-opus-5-5-low"
     },
     {
@@ -338,8 +338,8 @@
       "input": 4,
       "output": 20,
       "task": 10.04,
-      "tps": 97,
-      "ttft": 765.79,
+      "tps": 98,
+      "ttft": 778.63,
       "url": "https://artificialanalysis.ai/models/claude-opus-5-5"
     },
     {
@@ -352,8 +352,8 @@
       "input": 4,
       "output": 20,
       "task": 2.45,
-      "tps": 78,
-      "ttft": 14.6,
+      "tps": 76,
+      "ttft": 19.12,
       "url": "https://artificialanalysis.ai/models/claude-opus-5-5-medium"
     },
     {
@@ -367,7 +367,7 @@
       "output": 20,
       "task": 6.05,
       "tps": 78,
-      "ttft": 112.26,
+      "ttft": 140.99,
       "url": "https://artificialanalysis.ai/models/claude-opus-5-5-xhigh"
     },
     {
@@ -380,8 +380,8 @@
       "input": 2,
       "output": 10,
       "task": 1.64,
-      "tps": 97,
-      "ttft": 10.37,
+      "tps": 94,
+      "ttft": 10.59,
       "url": "https://artificialanalysis.ai/models/claude-sonnet-5-5-high"
     },
     {
@@ -394,8 +394,8 @@
       "input": 2,
       "output": 10,
       "task": 0.51,
-      "tps": 99,
-      "ttft": 1.01,
+      "tps": 96,
+      "ttft": 1.11,
       "url": "https://artificialanalysis.ai/models/claude-sonnet-5-5-low"
     },
     {
@@ -408,8 +408,8 @@
       "input": 2,
       "output": 10,
       "task": 10.02,
-      "tps": 131,
-      "ttft": 433.81,
+      "tps": 129,
+      "ttft": 487.69,
       "url": "https://artificialanalysis.ai/models/claude-sonnet-5-5"
     },
     {
@@ -422,7 +422,7 @@
       "input": 2,
       "output": 10,
       "task": 0.78,
-      "tps": 102,
+      "tps": 96,
       "ttft": 1.62,
       "url": "https://artificialanalysis.ai/models/claude-sonnet-5-5-medium"
     },
@@ -436,8 +436,8 @@
       "input": 2,
       "output": 10,
       "task": 4.09,
-      "tps": 101,
-      "ttft": 37.39,
+      "tps": 98,
+      "ttft": 42,
       "url": "https://artificialanalysis.ai/models/claude-sonnet-5-5-xhigh"
     },
     {
@@ -450,8 +450,8 @@
       "input": 1.32,
       "output": 3.96,
       "task": 0.85,
-      "tps": 61,
-      "ttft": 1.78,
+      "tps": 62,
+      "ttft": 1.74,
       "url": "https://artificialanalysis.ai/models/deepseek-v4-pro-high"
     },
     {
@@ -464,8 +464,8 @@
       "input": 1.32,
       "output": 3.96,
       "task": 1.77,
-      "tps": 63,
-      "ttft": 1.71,
+      "tps": 60,
+      "ttft": 1.82,
       "url": "https://artificialanalysis.ai/models/deepseek-v4-pro"
     },
     {
@@ -478,8 +478,8 @@
       "input": 1.32,
       "output": 3.96,
       "task": 0.98,
-      "tps": 55,
-      "ttft": 1.65,
+      "tps": 63,
+      "ttft": 1.59,
       "url": "https://artificialanalysis.ai/models/deepseek-v4-pro-non-reasoning"
     },
     {
@@ -492,8 +492,8 @@
       "input": 0.3,
       "output": 1.2,
       "task": 0.46,
-      "tps": 155,
-      "ttft": 0.89,
+      "tps": 166,
+      "ttft": 0.81,
       "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017-high"
     },
     {
@@ -506,8 +506,8 @@
       "input": 0.3,
       "output": 1.2,
       "task": 0.6,
-      "tps": 148,
-      "ttft": 0.82,
+      "tps": 166,
+      "ttft": 0.83,
       "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017"
     },
     {
@@ -520,8 +520,8 @@
       "input": 0.3,
       "output": 1.2,
       "task": 0.43,
-      "tps": 140,
-      "ttft": 0.88,
+      "tps": 170,
+      "ttft": 0.84,
       "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017-non-reasoning"
     },
     {
@@ -534,8 +534,8 @@
       "input": 0.28,
       "output": 1.13,
       "task": 1.14,
-      "tps": 256,
-      "ttft": 3.33,
+      "tps": 262,
+      "ttft": 3.72,
       "url": "https://artificialanalysis.ai/models/ernie-5-5-flash"
     },
     {
@@ -548,8 +548,8 @@
       "input": 0.25,
       "output": 1.5,
       "task": 0.21,
-      "tps": 330,
-      "ttft": 4.48,
+      "tps": 346,
+      "ttft": 4.52,
       "url": "https://artificialanalysis.ai/models/gemini-3-1-flash-lite-preview"
     },
     {
@@ -562,8 +562,8 @@
       "input": 0.3,
       "output": 2.5,
       "task": 0.69,
-      "tps": 406,
-      "ttft": 5.28,
+      "tps": 432,
+      "ttft": 5.69,
       "url": "https://artificialanalysis.ai/models/gemini-3-5-flash-lite"
     },
     {
@@ -576,8 +576,8 @@
       "input": 0.75,
       "output": 3.75,
       "task": 3.02,
-      "tps": 120,
-      "ttft": 24.25,
+      "tps": 121,
+      "ttft": 26.86,
       "url": "https://artificialanalysis.ai/models/gemini-3-8-flash"
     },
     {
@@ -591,7 +591,7 @@
       "output": 3.75,
       "task": null,
       "tps": 115,
-      "ttft": 1.52,
+      "ttft": 1.49,
       "url": "https://artificialanalysis.ai/models/gemini-3-8-flash-low"
     },
     {
@@ -604,7 +604,7 @@
       "input": 0.75,
       "output": 3.75,
       "task": 2.61,
-      "tps": 118,
+      "tps": 120,
       "ttft": 14.18,
       "url": "https://artificialanalysis.ai/models/gemini-3-8-flash-medium"
     },
@@ -619,7 +619,7 @@
       "output": 20,
       "task": 7.06,
       "tps": 112,
-      "ttft": 46.1,
+      "ttft": 46.43,
       "url": "https://artificialanalysis.ai/models/gemini-4-argon"
     },
     {
@@ -632,8 +632,8 @@
       "input": 4,
       "output": 20,
       "task": 8.63,
-      "tps": 96,
-      "ttft": 4.05,
+      "tps": 94,
+      "ttft": 3.99,
       "url": "https://artificialanalysis.ai/models/gemini-4-argon-medium"
     },
     {
@@ -646,8 +646,8 @@
       "input": 4,
       "output": 20,
       "task": 7.76,
-      "tps": 70,
-      "ttft": 143.07,
+      "tps": 71,
+      "ttft": 150.41,
       "url": "https://artificialanalysis.ai/models/gemini-4-carbon"
     },
     {
@@ -660,8 +660,8 @@
       "input": 4,
       "output": 20,
       "task": 7.19,
-      "tps": 68,
-      "ttft": 4.59,
+      "tps": 66,
+      "ttft": 3.98,
       "url": "https://artificialanalysis.ai/models/gemini-4-carbon-low"
     },
     {
@@ -674,8 +674,8 @@
       "input": 4,
       "output": 20,
       "task": 6.59,
-      "tps": 65,
-      "ttft": 46.7,
+      "tps": 63,
+      "ttft": 48.86,
       "url": "https://artificialanalysis.ai/models/gemini-4-carbon-medium"
     },
     {
@@ -688,8 +688,8 @@
       "input": 1.5,
       "output": 7.5,
       "task": 1.87,
-      "tps": 213,
-      "ttft": 19.96,
+      "tps": 207,
+      "ttft": 19.71,
       "url": "https://artificialanalysis.ai/models/gemini-4-hydrogen-high"
     },
     {
@@ -703,7 +703,7 @@
       "output": 7.5,
       "task": 0.37,
       "tps": 217,
-      "ttft": 7.74,
+      "ttft": 6.93,
       "url": "https://artificialanalysis.ai/models/gemini-4-hydrogen-low"
     },
     {
@@ -716,7 +716,7 @@
       "input": 1.5,
       "output": 7.5,
       "task": 0.8,
-      "tps": 197,
+      "tps": 195,
       "ttft": 12.59,
       "url": "https://artificialanalysis.ai/models/gemini-4-hydrogen-medium"
     },
@@ -730,8 +730,8 @@
       "input": 1.5,
       "output": 7.5,
       "task": 3.16,
-      "tps": 205,
-      "ttft": 58.73,
+      "tps": 206,
+      "ttft": 75.82,
       "url": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
     },
     {
@@ -744,8 +744,8 @@
       "input": 3,
       "output": 15,
       "task": 3.74,
-      "tps": 105,
-      "ttft": 35.79,
+      "tps": 109,
+      "ttft": 37.23,
       "url": "https://artificialanalysis.ai/models/gemini-4-neon-high"
     },
     {
@@ -758,8 +758,8 @@
       "input": 3,
       "output": 15,
       "task": 0.88,
-      "tps": 113,
-      "ttft": 21.21,
+      "tps": 111,
+      "ttft": 20.9,
       "url": "https://artificialanalysis.ai/models/gemini-4-neon-low"
     },
     {
@@ -772,8 +772,8 @@
       "input": 3,
       "output": 15,
       "task": 1.9,
-      "tps": 112,
-      "ttft": 24.89,
+      "tps": 113,
+      "ttft": 25.76,
       "url": "https://artificialanalysis.ai/models/gemini-4-neon-medium"
     },
     {
@@ -786,8 +786,8 @@
       "input": 3,
       "output": 15,
       "task": 6.44,
-      "tps": 109,
-      "ttft": 98.07,
+      "tps": 108,
+      "ttft": 106.17,
       "url": "https://artificialanalysis.ai/models/gemini-4-neon"
     },
     {
@@ -801,7 +801,7 @@
       "output": 0.3,
       "task": 0.16,
       "tps": 118,
-      "ttft": 0.81,
+      "ttft": 0.79,
       "url": "https://artificialanalysis.ai/models/gemma-4-26b-a4b"
     },
     {
@@ -814,8 +814,8 @@
       "input": 1.4,
       "output": 4.4,
       "task": 1.57,
-      "tps": 91,
-      "ttft": 1.41,
+      "tps": 86,
+      "ttft": 1.43,
       "url": "https://artificialanalysis.ai/models/glm-5-3-low"
     },
     {
@@ -828,8 +828,8 @@
       "input": 1.4,
       "output": 4.4,
       "task": 5.01,
-      "tps": 91,
-      "ttft": 1.13,
+      "tps": 93,
+      "ttft": 1.11,
       "url": "https://artificialanalysis.ai/models/glm-5-3"
     },
     {
@@ -842,9 +842,23 @@
       "input": 0.15,
       "output": 0.5,
       "task": 0.58,
-      "tps": 61,
-      "ttft": 1.55,
+      "tps": 59,
+      "ttft": 1.59,
       "url": "https://artificialanalysis.ai/models/glm-5-3-flash"
+    },
+    {
+      "id": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
+      "name": "GLM-5.4 (Max)",
+      "slug": "glm-5-4",
+      "creator": "Z AI",
+      "index": 42,
+      "blended": 2.15,
+      "input": 1.4,
+      "output": 4.4,
+      "task": 5.08,
+      "tps": null,
+      "ttft": null,
+      "url": "https://artificialanalysis.ai/models/glm-5-4"
     },
     {
       "id": "426d24c8-49ae-482a-b4a8-20f1c53f21c1",
@@ -856,7 +870,7 @@
       "input": 0.2,
       "output": 1.2,
       "task": 0.33,
-      "tps": 111,
+      "tps": 112,
       "ttft": 149.78,
       "url": "https://artificialanalysis.ai/models/gpt-5-6-luna"
     },
@@ -871,7 +885,7 @@
       "output": 12,
       "task": 3.73,
       "tps": 100,
-      "ttft": 148.16,
+      "ttft": 158.8,
       "url": "https://artificialanalysis.ai/models/gpt-5-6-terra"
     },
     {
@@ -885,7 +899,7 @@
       "output": 50,
       "task": 3.24,
       "tps": 45,
-      "ttft": 65.86,
+      "ttft": 107.7,
       "url": "https://artificialanalysis.ai/models/gpt-6-astra-high"
     },
     {
@@ -898,8 +912,8 @@
       "input": 10,
       "output": 50,
       "task": 1.42,
-      "tps": 44,
-      "ttft": 3.51,
+      "tps": 42,
+      "ttft": 3.7,
       "url": "https://artificialanalysis.ai/models/gpt-6-astra-low"
     },
     {
@@ -913,7 +927,7 @@
       "output": 50,
       "task": 6.24,
       "tps": 50,
-      "ttft": 337.31,
+      "ttft": 372.73,
       "url": "https://artificialanalysis.ai/models/gpt-6-astra"
     },
     {
@@ -926,8 +940,8 @@
       "input": 10,
       "output": 50,
       "task": 2.73,
-      "tps": 42,
-      "ttft": 6.54,
+      "tps": 43,
+      "ttft": 8.22,
       "url": "https://artificialanalysis.ai/models/gpt-6-astra-medium"
     },
     {
@@ -940,8 +954,8 @@
       "input": 10,
       "output": 50,
       "task": 3.66,
-      "tps": 48,
-      "ttft": 154.28,
+      "tps": 49,
+      "ttft": 233.02,
       "url": "https://artificialanalysis.ai/models/gpt-6-astra-xhigh"
     },
     {
@@ -954,8 +968,8 @@
       "input": 0.1,
       "output": 0.5,
       "task": 0.0729,
-      "tps": 144,
-      "ttft": 10.38,
+      "tps": 151,
+      "ttft": 14.58,
       "url": "https://artificialanalysis.ai/models/gpt-6-luna-high"
     },
     {
@@ -968,7 +982,7 @@
       "input": 0.1,
       "output": 0.5,
       "task": 0.0051,
-      "tps": 144,
+      "tps": 145,
       "ttft": 2.37,
       "url": "https://artificialanalysis.ai/models/gpt-6-luna-low"
     },
@@ -982,7 +996,7 @@
       "input": 0.1,
       "output": 0.5,
       "task": 0.15,
-      "tps": 141,
+      "tps": 144,
       "ttft": 88.45,
       "url": "https://artificialanalysis.ai/models/gpt-6-luna"
     },
@@ -996,8 +1010,8 @@
       "input": 0.1,
       "output": 0.5,
       "task": 0.0422,
-      "tps": 145,
-      "ttft": 5.09,
+      "tps": 148,
+      "ttft": 6.82,
       "url": "https://artificialanalysis.ai/models/gpt-6-luna-medium"
     },
     {
@@ -1010,8 +1024,8 @@
       "input": 0.1,
       "output": 0.5,
       "task": 0.0714,
-      "tps": 137,
-      "ttft": 1.75,
+      "tps": 139,
+      "ttft": 1.57,
       "url": "https://artificialanalysis.ai/models/gpt-6-luna-non-reasoning"
     },
     {
@@ -1024,8 +1038,8 @@
       "input": 0.1,
       "output": 0.5,
       "task": 0.1,
-      "tps": 139,
-      "ttft": 21.64,
+      "tps": 147,
+      "ttft": 31.48,
       "url": "https://artificialanalysis.ai/models/gpt-6-luna-xhigh"
     },
     {
@@ -1038,8 +1052,8 @@
       "input": 2,
       "output": 10,
       "task": 2.47,
-      "tps": 140,
-      "ttft": 87.76,
+      "tps": 137,
+      "ttft": 105.91,
       "url": "https://artificialanalysis.ai/models/gpt-6-sol"
     },
     {
@@ -1053,7 +1067,7 @@
       "output": 10,
       "task": 0.59,
       "tps": 46,
-      "ttft": 60.55,
+      "ttft": 86.27,
       "url": "https://artificialanalysis.ai/models/gpt-6-1-sol-high"
     },
     {
@@ -1066,8 +1080,8 @@
       "input": 2,
       "output": 10,
       "task": 0.16,
-      "tps": 42,
-      "ttft": 3.86,
+      "tps": 43,
+      "ttft": 3.69,
       "url": "https://artificialanalysis.ai/models/gpt-6-1-sol-low"
     },
     {
@@ -1081,7 +1095,7 @@
       "output": 10,
       "task": 1.27,
       "tps": 50,
-      "ttft": 303.95,
+      "ttft": 311.64,
       "url": "https://artificialanalysis.ai/models/gpt-6-1-sol"
     },
     {
@@ -1094,8 +1108,8 @@
       "input": 2,
       "output": 10,
       "task": 0.36,
-      "tps": 45,
-      "ttft": 6.43,
+      "tps": 43,
+      "ttft": 7.74,
       "url": "https://artificialanalysis.ai/models/gpt-6-1-sol-medium"
     },
     {
@@ -1108,8 +1122,8 @@
       "input": 2,
       "output": 10,
       "task": 0.76,
-      "tps": 50,
-      "ttft": 135.06,
+      "tps": 49,
+      "ttft": 181.88,
       "url": "https://artificialanalysis.ai/models/gpt-6-1-sol-xhigh"
     },
     {
@@ -1122,8 +1136,8 @@
       "input": 1,
       "output": 5,
       "task": 0.26,
-      "tps": 65,
-      "ttft": 27.93,
+      "tps": 66,
+      "ttft": 30.03,
       "url": "https://artificialanalysis.ai/models/gpt-6-1-terra-high"
     },
     {
@@ -1137,7 +1151,7 @@
       "output": 5,
       "task": 0.0713,
       "tps": 54,
-      "ttft": 3.21,
+      "ttft": 4.04,
       "url": "https://artificialanalysis.ai/models/gpt-6-1-terra-low"
     },
     {
@@ -1150,8 +1164,8 @@
       "input": 1,
       "output": 5,
       "task": 0.96,
-      "tps": 84,
-      "ttft": 400.49,
+      "tps": 77,
+      "ttft": 421.13,
       "url": "https://artificialanalysis.ai/models/gpt-6-1-terra"
     },
     {
@@ -1164,8 +1178,8 @@
       "input": 1,
       "output": 5,
       "task": 0.17,
-      "tps": 59,
-      "ttft": 5.68,
+      "tps": 53,
+      "ttft": 8.22,
       "url": "https://artificialanalysis.ai/models/gpt-6-1-terra-medium"
     },
     {
@@ -1178,8 +1192,8 @@
       "input": 1,
       "output": 5,
       "task": 0.23,
-      "tps": 54,
-      "ttft": 2.15,
+      "tps": 56,
+      "ttft": 2.58,
       "url": "https://artificialanalysis.ai/models/gpt-6-1-terra-non-reasoning"
     },
     {
@@ -1192,8 +1206,8 @@
       "input": 1,
       "output": 5,
       "task": 0.4,
-      "tps": 60,
-      "ttft": 88.97,
+      "tps": 53,
+      "ttft": 98.57,
       "url": "https://artificialanalysis.ai/models/gpt-6-1-terra-xhigh"
     },
     {
@@ -1206,8 +1220,8 @@
       "input": 8,
       "output": 40,
       "task": 2.07,
-      "tps": 32,
-      "ttft": 23.12,
+      "tps": 33,
+      "ttft": 47.15,
       "url": "https://artificialanalysis.ai/models/gpt-6-2-astra-high"
     },
     {
@@ -1220,8 +1234,8 @@
       "input": 8,
       "output": 40,
       "task": 0.66,
-      "tps": 30,
-      "ttft": 2.79,
+      "tps": 31,
+      "ttft": 2.73,
       "url": "https://artificialanalysis.ai/models/gpt-6-2-astra-low"
     },
     {
@@ -1234,8 +1248,8 @@
       "input": 8,
       "output": 40,
       "task": 4,
-      "tps": 46,
-      "ttft": 421.51,
+      "tps": 49,
+      "ttft": 452.74,
       "url": "https://artificialanalysis.ai/models/gpt-6-2-astra"
     },
     {
@@ -1248,8 +1262,8 @@
       "input": 8,
       "output": 40,
       "task": 1.62,
-      "tps": 32,
-      "ttft": 3.73,
+      "tps": 33,
+      "ttft": 3.6,
       "url": "https://artificialanalysis.ai/models/gpt-6-2-astra-medium"
     },
     {
@@ -1262,8 +1276,8 @@
       "input": 8,
       "output": 40,
       "task": 2.52,
-      "tps": 33,
-      "ttft": 56.86,
+      "tps": 37,
+      "ttft": 118.23,
       "url": "https://artificialanalysis.ai/models/gpt-6-2-astra-xhigh"
     },
     {
@@ -1277,7 +1291,7 @@
       "output": 10,
       "task": 0.56,
       "tps": 53,
-      "ttft": 19.73,
+      "ttft": 42.14,
       "url": "https://artificialanalysis.ai/models/gpt-6-2-sol-high"
     },
     {
@@ -1291,7 +1305,7 @@
       "output": 10,
       "task": 0.18,
       "tps": 50,
-      "ttft": 1.85,
+      "ttft": 1.83,
       "url": "https://artificialanalysis.ai/models/gpt-6-2-sol-low"
     },
     {
@@ -1304,8 +1318,8 @@
       "input": 2,
       "output": 10,
       "task": 1.01,
-      "tps": 63,
-      "ttft": 256.75,
+      "tps": 60,
+      "ttft": 283.62,
       "url": "https://artificialanalysis.ai/models/gpt-6-2-sol"
     },
     {
@@ -1318,7 +1332,7 @@
       "input": 2,
       "output": 10,
       "task": 0.41,
-      "tps": 52,
+      "tps": 51,
       "ttft": 4.57,
       "url": "https://artificialanalysis.ai/models/gpt-6-2-sol-medium"
     },
@@ -1333,7 +1347,7 @@
       "output": 10,
       "task": 0.65,
       "tps": 54,
-      "ttft": 83.9,
+      "ttft": 126.47,
       "url": "https://artificialanalysis.ai/models/gpt-6-2-sol-xhigh"
     },
     {
@@ -1346,8 +1360,8 @@
       "input": 0.15,
       "output": 0.6,
       "task": 0.35,
-      "tps": 232,
-      "ttft": 0.75,
+      "tps": 229,
+      "ttft": 0.73,
       "url": "https://artificialanalysis.ai/models/gpt-oss-120b"
     },
     {
@@ -1360,8 +1374,8 @@
       "input": 2,
       "output": 6,
       "task": 4.68,
-      "tps": 66,
-      "ttft": 39.07,
+      "tps": 67,
+      "ttft": 35.8,
       "url": "https://artificialanalysis.ai/models/grok-4-6-xhigh"
     },
     {
@@ -1374,8 +1388,8 @@
       "input": 2,
       "output": 6,
       "task": 6.18,
-      "tps": 84,
-      "ttft": 19.92,
+      "tps": 79,
+      "ttft": 20.42,
       "url": "https://artificialanalysis.ai/models/grok-4-7-high"
     },
     {
@@ -1388,8 +1402,8 @@
       "input": 2,
       "output": 6,
       "task": 2.92,
-      "tps": 75,
-      "ttft": 2.79,
+      "tps": 73,
+      "ttft": 3.12,
       "url": "https://artificialanalysis.ai/models/grok-4-7-low"
     },
     {
@@ -1402,8 +1416,8 @@
       "input": 2,
       "output": 6,
       "task": 7.77,
-      "tps": 80,
-      "ttft": 33.32,
+      "tps": 84,
+      "ttft": 38.76,
       "url": "https://artificialanalysis.ai/models/grok-4-7"
     },
     {
@@ -1416,8 +1430,8 @@
       "input": 1,
       "output": 4.05,
       "task": 0.62,
-      "tps": 142,
-      "ttft": 2.51,
+      "tps": 137,
+      "ttft": 2.46,
       "url": "https://artificialanalysis.ai/models/inkling-high"
     },
     {
@@ -1431,7 +1445,7 @@
       "output": 4.05,
       "task": 1.35,
       "tps": 142,
-      "ttft": 2.87,
+      "ttft": 2.69,
       "url": "https://artificialanalysis.ai/models/inkling"
     },
     {
@@ -1444,8 +1458,8 @@
       "input": 0.15,
       "output": 0.5,
       "task": 0.59,
-      "tps": 106,
-      "ttft": 2.37,
+      "tps": 132,
+      "ttft": 2.36,
       "url": "https://artificialanalysis.ai/models/inkling-2-mini"
     },
     {
@@ -1458,8 +1472,8 @@
       "input": 0.3,
       "output": 1,
       "task": 1.18,
-      "tps": 93,
-      "ttft": 1.43,
+      "tps": 92,
+      "ttft": 1.47,
       "url": "https://artificialanalysis.ai/models/inkling-2-small"
     },
     {
@@ -1472,8 +1486,8 @@
       "input": 0.3,
       "output": 1.2,
       "task": 0.2,
-      "tps": 185,
-      "ttft": 2.51,
+      "tps": 186,
+      "ttft": 2.62,
       "url": "https://artificialanalysis.ai/models/inkling-small"
     },
     {
@@ -1486,8 +1500,8 @@
       "input": 0.3,
       "output": 1.2,
       "task": 0.0614,
-      "tps": 189,
-      "ttft": 2.62,
+      "tps": 192,
+      "ttft": 2.72,
       "url": "https://artificialanalysis.ai/models/inkling-small-high"
     },
     {
@@ -1500,7 +1514,7 @@
       "input": 3,
       "output": 15,
       "task": 2.37,
-      "tps": 45,
+      "tps": 46,
       "ttft": 3.95,
       "url": "https://artificialanalysis.ai/models/kimi-k3-low"
     },
@@ -1514,8 +1528,8 @@
       "input": 2,
       "output": 10,
       "task": 3.68,
-      "tps": 28,
-      "ttft": 3.25,
+      "tps": 29,
+      "ttft": 2.8,
       "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro"
     },
     {
@@ -1528,7 +1542,7 @@
       "input": 0.08,
       "output": 0.2,
       "task": 0.17,
-      "tps": 429,
+      "tps": 418,
       "ttft": 0.27,
       "url": "https://artificialanalysis.ai/models/lfm3-1-7b"
     },
@@ -1542,7 +1556,7 @@
       "input": 0.1,
       "output": 0.5,
       "task": 0.12,
-      "tps": 435,
+      "tps": 432,
       "ttft": 0.35,
       "url": "https://artificialanalysis.ai/models/lfm3-vl-2b"
     },
@@ -1570,8 +1584,8 @@
       "input": 0.14,
       "output": 0.28,
       "task": 0.13,
-      "tps": 36,
-      "ttft": 2.64,
+      "tps": 34,
+      "ttft": 2.57,
       "url": "https://artificialanalysis.ai/models/mimo-v2-6-flash"
     },
     {
@@ -1584,8 +1598,8 @@
       "input": 0.43,
       "output": 0.87,
       "task": 0.26,
-      "tps": 42,
-      "ttft": 3.51,
+      "tps": 49,
+      "ttft": 2.98,
       "url": "https://artificialanalysis.ai/models/mimo-v2-6-pro"
     },
     {
@@ -1598,7 +1612,7 @@
       "input": 0.3,
       "output": 1.2,
       "task": 1.29,
-      "tps": 73,
+      "tps": 72,
       "ttft": 1.01,
       "url": "https://artificialanalysis.ai/models/minimax-m3"
     },
@@ -1612,7 +1626,7 @@
       "input": 0.15,
       "output": 0.6,
       "task": 0.49,
-      "tps": 114,
+      "tps": 107,
       "ttft": 1.23,
       "url": "https://artificialanalysis.ai/models/minimax-m3-1-flash"
     },
@@ -1626,7 +1640,7 @@
       "input": 0.7,
       "output": 2.1,
       "task": 2.06,
-      "tps": 93,
+      "tps": 95,
       "ttft": 2.37,
       "url": "https://artificialanalysis.ai/models/mistral-large-4"
     },
@@ -1640,8 +1654,8 @@
       "input": 0.7,
       "output": 2.1,
       "task": 1.41,
-      "tps": 92,
-      "ttft": 2.16,
+      "tps": 99,
+      "ttft": 1.93,
       "url": "https://artificialanalysis.ai/models/mistral-large-4-medium"
     },
     {
@@ -1654,8 +1668,8 @@
       "input": 0.7,
       "output": 2.1,
       "task": 4.21,
-      "tps": 91,
-      "ttft": 2.56,
+      "tps": 97,
+      "ttft": 2.46,
       "url": "https://artificialanalysis.ai/models/mistral-large-4-preview"
     },
     {
@@ -1668,8 +1682,8 @@
       "input": 1.5,
       "output": 7.5,
       "task": 1.04,
-      "tps": 167,
-      "ttft": 3.09,
+      "tps": 168,
+      "ttft": 3.03,
       "url": "https://artificialanalysis.ai/models/mistral-medium-3-5"
     },
     {
@@ -1682,8 +1696,8 @@
       "input": 0.15,
       "output": 0.6,
       "task": 0.0399,
-      "tps": 153,
-      "ttft": 0.95,
+      "tps": 155,
+      "ttft": 1.15,
       "url": "https://artificialanalysis.ai/models/mistral-small-4"
     },
     {
@@ -1696,8 +1710,8 @@
       "input": 0.1,
       "output": 0.5,
       "task": 0.14,
-      "tps": 464,
-      "ttft": 8.39,
+      "tps": 428,
+      "ttft": 10.6,
       "url": "https://artificialanalysis.ai/models/muse-ember"
     },
     {
@@ -1710,8 +1724,8 @@
       "input": 0.1,
       "output": 0.5,
       "task": 0.12,
-      "tps": 449,
-      "ttft": 5.47,
+      "tps": 394,
+      "ttft": 6.3,
       "url": "https://artificialanalysis.ai/models/muse-ember-xhigh"
     },
     {
@@ -1724,7 +1738,7 @@
       "input": 0.3,
       "output": 1.2,
       "task": 0.15,
-      "tps": 103,
+      "tps": 105,
       "ttft": 0.75,
       "url": "https://artificialanalysis.ai/models/muse-glimmer"
     },
@@ -1738,7 +1752,7 @@
       "input": 1.25,
       "output": 4.25,
       "task": 2.39,
-      "tps": 143,
+      "tps": 132,
       "ttft": 24.85,
       "url": "https://artificialanalysis.ai/models/muse-spark-1-3"
     },
@@ -1752,7 +1766,7 @@
       "input": 1.25,
       "output": 4.25,
       "task": 1.77,
-      "tps": 168,
+      "tps": 172,
       "ttft": 0.62,
       "url": "https://artificialanalysis.ai/models/muse-spark-open"
     },
@@ -1766,8 +1780,8 @@
       "input": 4,
       "output": 20,
       "task": 4.56,
-      "tps": 90,
-      "ttft": 15.49,
+      "tps": 95,
+      "ttft": 16.22,
       "url": "https://artificialanalysis.ai/models/muse-wonder-high"
     },
     {
@@ -1780,8 +1794,8 @@
       "input": 4,
       "output": 20,
       "task": 6.95,
-      "tps": 97,
-      "ttft": 31.76,
+      "tps": 108,
+      "ttft": 36.36,
       "url": "https://artificialanalysis.ai/models/muse-wonder"
     },
     {
@@ -1794,7 +1808,7 @@
       "input": 0.55,
       "output": 2.3,
       "task": 2.5,
-      "tps": 259,
+      "tps": 258,
       "ttft": 1.14,
       "url": "https://artificialanalysis.ai/models/nvidia-nemotron-3-ultra-550b-a55b"
     },
@@ -1808,8 +1822,8 @@
       "input": 0.06,
       "output": 0.2,
       "task": 0.24,
-      "tps": 369,
-      "ttft": 0.54,
+      "tps": 360,
+      "ttft": 0.6,
       "url": "https://artificialanalysis.ai/models/nemotron-3-5-lightning"
     },
     {
@@ -1822,8 +1836,8 @@
       "input": 0.15,
       "output": 0.5,
       "task": 0.51,
-      "tps": 451,
-      "ttft": 0.67,
+      "tps": 418,
+      "ttft": 0.65,
       "url": "https://artificialanalysis.ai/models/nemotron-3-5-super-vl"
     },
     {
@@ -1836,8 +1850,8 @@
       "input": 0.11,
       "output": 0.33,
       "task": 0.13,
-      "tps": 199,
-      "ttft": 1.92,
+      "tps": 177,
+      "ttft": 1.83,
       "url": "https://artificialanalysis.ai/models/quasar-1-2-358b"
     },
     {
@@ -1851,7 +1865,7 @@
       "output": 3,
       "task": 1.91,
       "tps": 59,
-      "ttft": 3.29,
+      "ttft": 3.32,
       "url": "https://artificialanalysis.ai/models/qwen3-8-27b-low"
     },
     {
@@ -1865,7 +1879,7 @@
       "output": 3,
       "task": 2.51,
       "tps": 62,
-      "ttft": 3.2,
+      "ttft": 3.26,
       "url": "https://artificialanalysis.ai/models/qwen3-8-27b-medium"
     },
     {
@@ -1878,8 +1892,8 @@
       "input": 0.5,
       "output": 3,
       "task": 4.63,
-      "tps": 60,
-      "ttft": 3.54,
+      "tps": 59,
+      "ttft": 3.31,
       "url": "https://artificialanalysis.ai/models/qwen3-8-27b-non-reasoning"
     },
     {
@@ -1892,8 +1906,8 @@
       "input": 0.5,
       "output": 3,
       "task": 3.53,
-      "tps": 64,
-      "ttft": 3.09,
+      "tps": 63,
+      "ttft": 3.08,
       "url": "https://artificialanalysis.ai/models/qwen3-8-27b"
     },
     {
@@ -1907,7 +1921,7 @@
       "output": 6,
       "task": 10.03,
       "tps": 40,
-      "ttft": 3.11,
+      "ttft": 3.06,
       "url": "https://artificialanalysis.ai/models/qwen3-8-max"
     },
     {
@@ -1920,9 +1934,23 @@
       "input": 0.15,
       "output": 0.47,
       "task": 0.57,
-      "tps": 85,
-      "ttft": 2.16,
+      "tps": 89,
+      "ttft": 2.14,
       "url": "https://artificialanalysis.ai/models/qwen3-8-flash-next"
+    },
+    {
+      "id": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
+      "name": "Qwen4 35B A3B (Xhigh)",
+      "slug": "qwen4-35b-a3b",
+      "creator": "Alibaba",
+      "index": 25,
+      "blended": 0.135,
+      "input": 0.06,
+      "output": 0.36,
+      "task": 0.55,
+      "tps": 261,
+      "ttft": 2.13,
+      "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
     },
     {
       "id": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
@@ -1934,8 +1962,8 @@
       "input": 1.5,
       "output": 4.5,
       "task": 3.27,
-      "tps": 89,
-      "ttft": 3.05,
+      "tps": 84,
+      "ttft": 2.94,
       "url": "https://artificialanalysis.ai/models/qwen4-max"
     },
     {
@@ -1948,8 +1976,8 @@
       "input": 0.3,
       "output": 1.2,
       "task": 1.33,
-      "tps": 77,
-      "ttft": 2.02,
+      "tps": 69,
+      "ttft": 2.06,
       "url": "https://artificialanalysis.ai/models/solar-pro4"
     },
     {
@@ -1962,8 +1990,8 @@
       "input": 1,
       "output": 2.7,
       "task": 1.48,
-      "tps": 130,
-      "ttft": 1.61,
+      "tps": 134,
+      "ttft": 1.6,
       "url": "https://artificialanalysis.ai/models/step-5"
     },
     {
@@ -1990,9 +2018,23 @@
       "input": 0.83,
       "output": 2.5,
       "task": 1.03,
-      "tps": 105,
-      "ttft": 2.41,
+      "tps": 104,
+      "ttft": 2.35,
       "url": "https://artificialanalysis.ai/models/tencent-hy4"
+    },
+    {
+      "id": "a6f93165-e4d1-4fee-a20b-eb0e966e4478",
+      "name": "Tencent Hy4 Flash",
+      "slug": "tencent-hy4-flash",
+      "creator": "Tencent",
+      "index": 24,
+      "blended": 0.123,
+      "input": 0.07,
+      "output": 0.28,
+      "task": 0.0562,
+      "tps": 166,
+      "ttft": 3.04,
+      "url": "https://artificialanalysis.ai/models/tencent-hy4-flash"
     }
   ]
 }

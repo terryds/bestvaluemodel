@@ -3,6 +3,19 @@
     "date": "2026-12-04",
     "added": [
       {
+        "name": "MiniMax-M4",
+        "creator": "MiniMax",
+        "index": 47,
+        "blended": 1.375
+      }
+    ],
+    "removed": [],
+    "changed": []
+  },
+  {
+    "date": "2026-12-04",
+    "added": [
+      {
         "name": "GLM-5.4 (Max)",
         "creator": "Z AI",
         "index": 42,

@@ -3,6 +3,25 @@
     "date": "2026-12-08",
     "added": [
       {
+        "name": "Ling 3.2 Flash",
+        "creator": "InclusionAI",
+        "index": 33,
+        "blended": 0.111
+      },
+      {
+        "name": "Muse Ember 1.1 (Max)",
+        "creator": "Meta",
+        "index": 41,
+        "blended": 0.14
+      }
+    ],
+    "removed": [],
+    "changed": []
+  },
+  {
+    "date": "2026-12-08",
+    "added": [
+      {
         "name": "GLM-5.4 (High)",
         "creator": "Z AI",
         "index": 36,

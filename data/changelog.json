@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-09",
+    "added": [
+      {
+        "name": "Solar Mini 4.5",
+        "creator": "Upstage",
+        "index": 24,
+        "blended": 0.175
+      }
+    ],
+    "removed": [],
+    "changed": []
+  },
+  {
     "date": "2026-12-08",
     "added": [
       {

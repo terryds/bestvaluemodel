@@ -1,5 +1,36 @@
 [
   {
+    "date": "2026-12-10",
+    "added": [
+      {
+        "name": "MiniMax-M4 (High)",
+        "creator": "MiniMax",
+        "index": 40,
+        "blended": 1.375
+      },
+      {
+        "name": "MiniMax-M4 (Low)",
+        "creator": "MiniMax",
+        "index": 40,
+        "blended": 1.375
+      },
+      {
+        "name": "MiniMax-M4 (Medium)",
+        "creator": "MiniMax",
+        "index": 41,
+        "blended": 1.375
+      },
+      {
+        "name": "MiniMax-M4 (Xhigh)",
+        "creator": "MiniMax",
+        "index": 42,
+        "blended": 1.375
+      }
+    ],
+    "removed": [],
+    "changed": []
+  },
+  {
     "date": "2026-12-09",
     "added": [
       {

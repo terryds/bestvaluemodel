@@ -1,5 +1,361 @@
 [
   {
+    "date": "2026-12-11",
+    "added": [
+      {
+        "name": "Qwen4 35B A3B (High)",
+        "creator": "Alibaba",
+        "index": 23,
+        "blended": 0.135
+      },
+      {
+        "name": "Qwen4 35B A3B (Low)",
+        "creator": "Alibaba",
+        "index": 23,
+        "blended": 0.135
+      },
+      {
+        "name": "Qwen4 35B A3B (Non-reasoning)",
+        "creator": "Alibaba",
+        "index": 14,
+        "blended": 0.135
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "name": "Claude Haiku 5.5 (High)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.16,
+            "to": 0.66
+          }
+        ]
+      },
+      {
+        "name": "Claude Haiku 5.5 (Low)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.0438,
+            "to": 0.12
+          }
+        ]
+      },
+      {
+        "name": "Claude Haiku 5.5 (Max)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.41,
+            "to": 1.87
+          }
+        ]
+      },
+      {
+        "name": "Claude Haiku 5.5 (Medium)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.0918,
+            "to": 0.34
+          }
+        ]
+      },
+      {
+        "name": "Claude Haiku 5.5 (Xhigh)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.25,
+            "to": 1.09
+          }
+        ]
+      },
+      {
+        "name": "GPT-5.6 Luna (Max)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.33,
+            "to": 0.34
+          }
+        ]
+      },
+      {
+        "name": "GPT-5.6 Terra (Max)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 3.73,
+            "to": 3.87
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Astra (High)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 3.24,
+            "to": 3.45
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Astra (Low)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 1.42,
+            "to": 1.54
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Astra (Max)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 6.24,
+            "to": 7.09
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Astra (Medium)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 2.73,
+            "to": 3
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Astra (Xhigh)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 3.66,
+            "to": 3.91
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Luna (High)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.0729,
+            "to": 0.0845
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Luna (Low)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.0051,
+            "to": 0.0056
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Luna (Max)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.15,
+            "to": 0.2
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Luna (Medium)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.0422,
+            "to": 0.0459
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Luna (Non-reasoning)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.0714,
+            "to": 0.0985
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Luna (Xhigh)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.1,
+            "to": 0.14
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Sol (Max)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 2.47,
+            "to": 3.28
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.1 Sol (High)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.59,
+            "to": 0.64
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.1 Sol (Low)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.16,
+            "to": 0.17
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.1 Sol (Max)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 1.27,
+            "to": 1.46
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.1 Sol (Medium)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.36,
+            "to": 0.38
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.1 Sol (Xhigh)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.76,
+            "to": 0.85
+          }
+        ]
+      },
+      {
+        "name": "Grok 4.6 (Xhigh)",
+        "creator": "SpaceXAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 4.68,
+            "to": 6.26
+          }
+        ]
+      },
+      {
+        "name": "Grok 4.7 (High)",
+        "creator": "SpaceXAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 6.18,
+            "to": 9.39
+          }
+        ]
+      },
+      {
+        "name": "Grok 4.7 (Low)",
+        "creator": "SpaceXAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 2.92,
+            "to": 3.72
+          }
+        ]
+      },
+      {
+        "name": "Grok 4.7 (Xhigh)",
+        "creator": "SpaceXAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 7.77,
+            "to": 12.43
+          }
+        ]
+      },
+      {
+        "name": "Muse Ember (Max)",
+        "creator": "Meta",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.14,
+            "to": 0.18
+          }
+        ]
+      },
+      {
+        "name": "Muse Ember (Xhigh)",
+        "creator": "Meta",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.12,
+            "to": 0.15
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "added": [
       {

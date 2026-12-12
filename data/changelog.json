@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-12",
+    "added": [
+      {
+        "name": "GPT-6.3 Astra (High)",
+        "creator": "OpenAI",
+        "index": 61,
+        "blended": 16
+      },
+      {
+        "name": "GPT-6.3 Astra (Low)",
+        "creator": "OpenAI",
+        "index": 43,
+        "blended": 16
+      },
+      {
+        "name": "GPT-6.3 Astra (Max)",
+        "creator": "OpenAI",
+        "index": 64,
+        "blended": 16
+      },
+      {
+        "name": "GPT-6.3 Astra (Medium)",
+        "creator": "OpenAI",
+        "index": 57,
+        "blended": 16
+      },
+      {
+        "name": "GPT-6.3 Astra (Persistent)",
+        "creator": "OpenAI",
+        "index": 63,
+        "blended": 16
+      },
+      {
+        "name": "GPT-6.3 Astra (Xhigh)",
+        "creator": "OpenAI",
+        "index": 62,
+        "blended": 16
+      }
+    ],
+    "removed": [],
+    "changed": []
+  },
+  {
     "date": "2026-12-11",
     "added": [
       {

@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-12T09:31:49.148Z",
+  "fetched_at": "2026-12-16T08:31:23.067Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5,
   "attribution": "Data from Artificial Analysis (https://artificialanalysis.ai/). Attribution required.",
-  "count": 164,
+  "count": 165,
   "models": [
     {
       "id": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
@@ -525,6 +525,20 @@
       "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017-non-reasoning"
     },
     {
+      "id": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
+      "name": "DeepSeek V4.1 Flash 1214 (Max)",
+      "slug": "deepseek-v4-1-flash",
+      "creator": "DeepSeek",
+      "index": 41,
+      "blended": 0.525,
+      "input": 0.3,
+      "output": 1.2,
+      "task": 0.86,
+      "tps": null,
+      "ttft": null,
+      "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
+    },
+    {
       "id": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
       "name": "ERNIE 5.5 Flash Preview",
       "slug": "ernie-5-5-flash",
@@ -796,10 +810,10 @@
       "slug": "gemma-4-26b-a4b",
       "creator": "Google",
       "index": 4,
-      "blended": 0.143,
-      "input": 0.09,
+      "blended": 0.135,
+      "input": 0.08,
       "output": 0.3,
-      "task": 0.16,
+      "task": 0.15,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/gemma-4-26b-a4b"

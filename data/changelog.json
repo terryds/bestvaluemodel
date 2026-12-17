@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-17",
+    "added": [
+      {
+        "name": "Mistral 5 Flash (Max)",
+        "creator": "Mistral",
+        "index": 40,
+        "blended": 0.308
+      },
+      {
+        "name": "Mistral 5 Nano (Max)",
+        "creator": "Mistral",
+        "index": 36,
+        "blended": 0.15
+      }
+    ],
+    "removed": [],
+    "changed": []
+  },
+  {
     "date": "2026-12-16",
     "added": [
       {

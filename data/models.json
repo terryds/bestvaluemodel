@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-16T21:01:54.129Z",
+  "fetched_at": "2026-12-17T22:02:55.011Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5,
   "attribution": "Data from Artificial Analysis (https://artificialanalysis.ai/). Attribution required.",
-  "count": 165,
+  "count": 167,
   "models": [
     {
       "id": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
@@ -1839,6 +1839,34 @@
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/minimax-m4-xhigh"
+    },
+    {
+      "id": "44cb7922-27b5-4333-b054-108e6178a519",
+      "name": "Mistral 5 Flash (Max)",
+      "slug": "mistral-5-0-flash",
+      "creator": "Mistral",
+      "index": 40,
+      "blended": 0.308,
+      "input": 0.21,
+      "output": 0.6,
+      "task": 0.83,
+      "tps": null,
+      "ttft": null,
+      "url": "https://artificialanalysis.ai/models/mistral-5-0-flash"
+    },
+    {
+      "id": "50945556-858a-4154-83e5-8a9d0a211eae",
+      "name": "Mistral 5 Nano (Max)",
+      "slug": "mistral-5-0-nano",
+      "creator": "Mistral",
+      "index": 36,
+      "blended": 0.15,
+      "input": 0.1,
+      "output": 0.3,
+      "task": 0.48,
+      "tps": null,
+      "ttft": null,
+      "url": "https://artificialanalysis.ai/models/mistral-5-0-nano"
     },
     {
       "id": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",

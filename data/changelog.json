@@ -1,5 +1,1887 @@
 [
   {
+    "date": "2026-12-18",
+    "added": [
+      {
+        "name": "DeepSeek V4.1 Flash 1214 (High)",
+        "creator": "DeepSeek",
+        "index": 36,
+        "blended": 0.525
+      },
+      {
+        "name": "Gemini Helium (High)",
+        "creator": "Google",
+        "index": 50,
+        "blended": 3
+      },
+      {
+        "name": "Gemini Helium (Low)",
+        "creator": "Google",
+        "index": 25,
+        "blended": 3
+      },
+      {
+        "name": "Gemini Helium (Medium)",
+        "creator": "Google",
+        "index": 40,
+        "blended": 3
+      },
+      {
+        "name": "Gemini Helium (Minimal)",
+        "creator": "Google",
+        "index": 21,
+        "blended": 3
+      },
+      {
+        "name": "Gemini Helium (Xhigh)",
+        "creator": "Google",
+        "index": 55,
+        "blended": 3
+      }
+    ],
+    "removed": [
+      {
+        "name": "Agnes 2.5 Pro Theta",
+        "creator": "Sapiens AI",
+        "index": 24,
+        "blended": 0.15
+      },
+      {
+        "name": "Apodex 1.1",
+        "creator": "Apodex",
+        "index": 14,
+        "blended": 0.975
+      },
+      {
+        "name": "Claude 4.5 Haiku (Reasoning)",
+        "creator": "Anthropic",
+        "index": 7,
+        "blended": 2
+      },
+      {
+        "name": "Claude Fable 5.1 (High, Default Fallback)",
+        "creator": "Anthropic",
+        "index": 47,
+        "blended": 20
+      },
+      {
+        "name": "Claude Fable 5.1 (Low, Default Fallback)",
+        "creator": "Anthropic",
+        "index": 39,
+        "blended": 20
+      },
+      {
+        "name": "Claude Fable 5.1 (Max, Default Fallback)",
+        "creator": "Anthropic",
+        "index": 49,
+        "blended": 20
+      },
+      {
+        "name": "Claude Fable 5.1 (Medium, Default Fallback)",
+        "creator": "Anthropic",
+        "index": 43,
+        "blended": 20
+      },
+      {
+        "name": "Claude Fable 5.1 (Xhigh, Default Fallback)",
+        "creator": "Anthropic",
+        "index": 50,
+        "blended": 20
+      },
+      {
+        "name": "Claude Opus 5 (Max)",
+        "creator": "Anthropic",
+        "index": 44,
+        "blended": 10
+      },
+      {
+        "name": "DeepSeek V4 Pro 0813 (High)",
+        "creator": "DeepSeek",
+        "index": 21,
+        "blended": 1.98
+      },
+      {
+        "name": "DeepSeek V4 Pro 0813 (Max)",
+        "creator": "DeepSeek",
+        "index": 23,
+        "blended": 1.98
+      },
+      {
+        "name": "DeepSeek V4 Pro 0813 (Non-reasoning)",
+        "creator": "DeepSeek",
+        "index": 13,
+        "blended": 1.98
+      },
+      {
+        "name": "DeepSeek V4.1 Flash 1017 (High)",
+        "creator": "DeepSeek",
+        "index": 29,
+        "blended": 0.525
+      },
+      {
+        "name": "DeepSeek V4.1 Flash 1017 (Non-reasoning)",
+        "creator": "DeepSeek",
+        "index": 19,
+        "blended": 0.525
+      },
+      {
+        "name": "Gemini 3.1 Flash-Lite",
+        "creator": "Google",
+        "index": 6,
+        "blended": 0.563
+      },
+      {
+        "name": "Gemini 3.5 Flash-Lite",
+        "creator": "Google",
+        "index": 12,
+        "blended": 0.85
+      },
+      {
+        "name": "Gemini 3.8 Flash (High)",
+        "creator": "Google",
+        "index": 31,
+        "blended": 1.5
+      },
+      {
+        "name": "Gemini 3.8 Flash (Low)",
+        "creator": "Google",
+        "index": 22,
+        "blended": 1.5
+      },
+      {
+        "name": "Gemini 3.8 Flash (Medium)",
+        "creator": "Google",
+        "index": 30,
+        "blended": 1.5
+      },
+      {
+        "name": "Gemini 4 Argon (High)",
+        "creator": "Google",
+        "index": 51,
+        "blended": 8
+      },
+      {
+        "name": "Gemini 4 Argon (Medium)",
+        "creator": "Google",
+        "index": 48,
+        "blended": 8
+      },
+      {
+        "name": "Gemma 4 26B A4B (Reasoning)",
+        "creator": "Google",
+        "index": 4,
+        "blended": 0.135
+      },
+      {
+        "name": "GLM-5.3 (Low)",
+        "creator": "Z.ai",
+        "index": 23,
+        "blended": 2.15
+      },
+      {
+        "name": "GLM-5.3 (Max)",
+        "creator": "Z.ai",
+        "index": 32,
+        "blended": 2.15
+      },
+      {
+        "name": "GLM-5.4 (High)",
+        "creator": "Z.ai",
+        "index": 36,
+        "blended": 2.15
+      },
+      {
+        "name": "GPT-5.6 Luna (Max)",
+        "creator": "OpenAI",
+        "index": 24,
+        "blended": 0.45
+      },
+      {
+        "name": "GPT-5.6 Terra (Max)",
+        "creator": "OpenAI",
+        "index": 32,
+        "blended": 4.5
+      },
+      {
+        "name": "GPT-6 Astra (High)",
+        "creator": "OpenAI",
+        "index": 55,
+        "blended": 20
+      },
+      {
+        "name": "GPT-6 Astra (Low)",
+        "creator": "OpenAI",
+        "index": 43,
+        "blended": 20
+      },
+      {
+        "name": "GPT-6 Astra (Max)",
+        "creator": "OpenAI",
+        "index": 57,
+        "blended": 20
+      },
+      {
+        "name": "GPT-6 Astra (Medium)",
+        "creator": "OpenAI",
+        "index": 52,
+        "blended": 20
+      },
+      {
+        "name": "GPT-6 Astra (Xhigh)",
+        "creator": "OpenAI",
+        "index": 55,
+        "blended": 20
+      },
+      {
+        "name": "GPT-6 Sol (Max)",
+        "creator": "OpenAI",
+        "index": 44,
+        "blended": 4
+      },
+      {
+        "name": "GPT-6.1 Sol (High)",
+        "creator": "OpenAI",
+        "index": 50,
+        "blended": 4
+      },
+      {
+        "name": "GPT-6.1 Sol (Low)",
+        "creator": "OpenAI",
+        "index": 35,
+        "blended": 4
+      },
+      {
+        "name": "GPT-6.1 Sol (Max)",
+        "creator": "OpenAI",
+        "index": 55,
+        "blended": 4
+      },
+      {
+        "name": "GPT-6.1 Sol (Medium)",
+        "creator": "OpenAI",
+        "index": 46,
+        "blended": 4
+      },
+      {
+        "name": "GPT-6.1 Sol (Xhigh)",
+        "creator": "OpenAI",
+        "index": 52,
+        "blended": 4
+      },
+      {
+        "name": "GPT-6.2 Astra (High)",
+        "creator": "OpenAI",
+        "index": 60,
+        "blended": 16
+      },
+      {
+        "name": "GPT-6.2 Astra (Low)",
+        "creator": "OpenAI",
+        "index": 46,
+        "blended": 16
+      },
+      {
+        "name": "GPT-6.2 Astra (Max)",
+        "creator": "OpenAI",
+        "index": 62,
+        "blended": 16
+      },
+      {
+        "name": "GPT-6.2 Astra (Medium)",
+        "creator": "OpenAI",
+        "index": 57,
+        "blended": 16
+      },
+      {
+        "name": "GPT-6.2 Astra (Xhigh)",
+        "creator": "OpenAI",
+        "index": 62,
+        "blended": 16
+      },
+      {
+        "name": "GPT-6.3 Astra (Persistent)",
+        "creator": "OpenAI",
+        "index": 63,
+        "blended": 16
+      },
+      {
+        "name": "gpt-oss-120b (High)",
+        "creator": "OpenAI",
+        "index": 4,
+        "blended": 0.262
+      },
+      {
+        "name": "Grok 4.6 (Xhigh)",
+        "creator": "SpaceXAI",
+        "index": 31,
+        "blended": 3
+      },
+      {
+        "name": "Inkling (High)",
+        "creator": "Thinking Machines",
+        "index": 11,
+        "blended": 1.763
+      },
+      {
+        "name": "Inkling (Xhigh)",
+        "creator": "Thinking Machines",
+        "index": 13,
+        "blended": 1.763
+      },
+      {
+        "name": "Inkling Small",
+        "creator": "Thinking Machines",
+        "index": 13,
+        "blended": 0.525
+      },
+      {
+        "name": "Inkling Small (High)",
+        "creator": "Thinking Machines",
+        "index": 10,
+        "blended": 0.525
+      },
+      {
+        "name": "Kimi K3 (Low)",
+        "creator": "Kimi",
+        "index": 17,
+        "blended": 6
+      },
+      {
+        "name": "LFM3-1.7B",
+        "creator": "Liquid AI",
+        "index": 6,
+        "blended": 0.11
+      },
+      {
+        "name": "LFM3-VL-2B",
+        "creator": "Liquid AI",
+        "index": 2,
+        "blended": 0.2
+      },
+      {
+        "name": "Ling 3.1 Flash 1019",
+        "creator": "InclusionAI",
+        "index": 30,
+        "blended": 0.45
+      },
+      {
+        "name": "Ling 3.2 Flash",
+        "creator": "InclusionAI",
+        "index": 33,
+        "blended": 0.111
+      },
+      {
+        "name": "MiMo-V2.6-Flash",
+        "creator": "Xiaomi",
+        "index": 27,
+        "blended": 0.175
+      },
+      {
+        "name": "MiniMax-M3",
+        "creator": "MiniMax",
+        "index": 19,
+        "blended": 0.525
+      },
+      {
+        "name": "MiniMax-M3.1-Flash",
+        "creator": "MiniMax",
+        "index": 29,
+        "blended": 0.262
+      },
+      {
+        "name": "MiniMax-M4 (High)",
+        "creator": "MiniMax",
+        "index": 40,
+        "blended": 1.375
+      },
+      {
+        "name": "MiniMax-M4 (Medium)",
+        "creator": "MiniMax",
+        "index": 41,
+        "blended": 1.375
+      },
+      {
+        "name": "MiniMax-M4 (Xhigh)",
+        "creator": "MiniMax",
+        "index": 42,
+        "blended": 1.375
+      },
+      {
+        "name": "Mistral Large 4 (Medium)",
+        "creator": "Mistral",
+        "index": 23,
+        "blended": 1.05
+      },
+      {
+        "name": "Mistral Large 4 Preview",
+        "creator": "Mistral",
+        "index": 25,
+        "blended": 1.05
+      },
+      {
+        "name": "Mistral Medium 3.5",
+        "creator": "Mistral",
+        "index": 5,
+        "blended": 3
+      },
+      {
+        "name": "Mistral Small 4 (Reasoning)",
+        "creator": "Mistral",
+        "index": 4,
+        "blended": 0.262
+      },
+      {
+        "name": "Muse Ember (Max)",
+        "creator": "Meta",
+        "index": 36,
+        "blended": 0.2
+      },
+      {
+        "name": "Muse Ember (Xhigh)",
+        "creator": "Meta",
+        "index": 34,
+        "blended": 0.2
+      },
+      {
+        "name": "Muse Spark 1.3 (Max)",
+        "creator": "Meta",
+        "index": 37,
+        "blended": 2
+      },
+      {
+        "name": "Muse Spark Open (Xhigh)",
+        "creator": "Meta",
+        "index": 25,
+        "blended": 2
+      },
+      {
+        "name": "Nemotron 3 Ultra 550B A55B (Reasoning)",
+        "creator": "NVIDIA",
+        "index": 12,
+        "blended": 0.988
+      },
+      {
+        "name": "Nemotron 3.5 Lightning",
+        "creator": "NVIDIA",
+        "index": 6,
+        "blended": 0.095
+      },
+      {
+        "name": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
+        "creator": "Multiverse Computing",
+        "index": 23,
+        "blended": 0.165
+      },
+      {
+        "name": "Qwen3.8 27B (Low)",
+        "creator": "Alibaba",
+        "index": 16,
+        "blended": 1.125
+      },
+      {
+        "name": "Qwen3.8 27B (Medium)",
+        "creator": "Alibaba",
+        "index": 18,
+        "blended": 1.125
+      },
+      {
+        "name": "Qwen3.8 27B (Non-reasoning)",
+        "creator": "Alibaba",
+        "index": 10,
+        "blended": 1.125
+      },
+      {
+        "name": "Qwen3.8 27B (Xhigh)",
+        "creator": "Alibaba",
+        "index": 20,
+        "blended": 1.125
+      },
+      {
+        "name": "Qwen3.8 Max (0902)",
+        "creator": "Alibaba",
+        "index": 34,
+        "blended": 3
+      },
+      {
+        "name": "Qwen3.8-Flash-Next",
+        "creator": "Alibaba",
+        "index": 28,
+        "blended": 0.23
+      },
+      {
+        "name": "Qwen4 35B A3B (High)",
+        "creator": "Alibaba",
+        "index": 23,
+        "blended": 0.135
+      },
+      {
+        "name": "Qwen4 35B A3B (Low)",
+        "creator": "Alibaba",
+        "index": 23,
+        "blended": 0.135
+      },
+      {
+        "name": "Solar Pro 4",
+        "creator": "Upstage",
+        "index": 14,
+        "blended": 0.525
+      },
+      {
+        "name": "Step 5 Preview",
+        "creator": "StepFun",
+        "index": 29,
+        "blended": 1.425
+      }
+    ],
+    "changed": [
+      {
+        "name": "Amazon Ergo",
+        "creator": "Amazon",
+        "fields": [
+          {
+            "field": "index",
+            "from": 38,
+            "to": 35
+          },
+          {
+            "field": "cost/task",
+            "from": 1.67,
+            "to": 2.12
+          }
+        ]
+      },
+      {
+        "name": "Beam 1.0",
+        "creator": "Reflection",
+        "fields": [
+          {
+            "field": "index",
+            "from": 18,
+            "to": 15
+          },
+          {
+            "field": "cost/task",
+            "from": 0.28,
+            "to": 0.41
+          }
+        ]
+      },
+      {
+        "name": "Claude Fable 5.2 (High, Default Fallback)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 62,
+            "to": 58
+          },
+          {
+            "field": "cost/task",
+            "from": 9.08,
+            "to": 11
+          }
+        ]
+      },
+      {
+        "name": "Claude Fable 5.2 (Low, Default Fallback)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 54,
+            "to": 51
+          },
+          {
+            "field": "cost/task",
+            "from": 3.1,
+            "to": 3.74
+          }
+        ]
+      },
+      {
+        "name": "Claude Fable 5.2 (Max, Default Fallback)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 65,
+            "to": 62
+          },
+          {
+            "field": "cost/task",
+            "from": 26.54,
+            "to": 32.63
+          }
+        ]
+      },
+      {
+        "name": "Claude Fable 5.2 (Medium, Default Fallback)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 56,
+            "to": 54
+          },
+          {
+            "field": "cost/task",
+            "from": 3.8,
+            "to": 4.61
+          }
+        ]
+      },
+      {
+        "name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 62,
+            "to": 59
+          },
+          {
+            "field": "cost/task",
+            "from": 14.83,
+            "to": 18.26
+          }
+        ]
+      },
+      {
+        "name": "Claude Haiku 5.5 (High)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 30,
+            "to": 26
+          },
+          {
+            "field": "cost/task",
+            "from": 0.66,
+            "to": 0.84
+          }
+        ]
+      },
+      {
+        "name": "Claude Haiku 5.5 (Low)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 19,
+            "to": 17
+          },
+          {
+            "field": "cost/task",
+            "from": 0.12,
+            "to": 0.18
+          }
+        ]
+      },
+      {
+        "name": "Claude Haiku 5.5 (Max)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 37,
+            "to": 34
+          },
+          {
+            "field": "cost/task",
+            "from": 1.87,
+            "to": 2.28
+          }
+        ]
+      },
+      {
+        "name": "Claude Haiku 5.5 (Medium)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 25,
+            "to": 22
+          },
+          {
+            "field": "cost/task",
+            "from": 0.34,
+            "to": 0.46
+          }
+        ]
+      },
+      {
+        "name": "Claude Haiku 5.5 (Xhigh)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 35,
+            "to": 31
+          },
+          {
+            "field": "cost/task",
+            "from": 1.09,
+            "to": 1.33
+          }
+        ]
+      },
+      {
+        "name": "Claude Opus 5.5 (High, Default Fallback)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 52,
+            "to": 48
+          },
+          {
+            "field": "cost/task",
+            "from": 3.46,
+            "to": 4.17
+          }
+        ]
+      },
+      {
+        "name": "Claude Opus 5.5 (Low, Default Fallback)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 35,
+            "to": 32
+          },
+          {
+            "field": "cost/task",
+            "from": 0.98,
+            "to": 1.16
+          }
+        ]
+      },
+      {
+        "name": "Claude Opus 5.5 (Max, Default Fallback)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 59,
+            "to": 55
+          },
+          {
+            "field": "cost/task",
+            "from": 10.04,
+            "to": 12.22
+          }
+        ]
+      },
+      {
+        "name": "Claude Opus 5.5 (Medium, Default Fallback)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 48,
+            "to": 45
+          },
+          {
+            "field": "cost/task",
+            "from": 2.45,
+            "to": 2.91
+          }
+        ]
+      },
+      {
+        "name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 58,
+            "to": 54
+          },
+          {
+            "field": "cost/task",
+            "from": 6.05,
+            "to": 7.4
+          }
+        ]
+      },
+      {
+        "name": "Claude Sonnet 5.5 (High, Default Fallback)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 41,
+            "to": 38
+          },
+          {
+            "field": "cost/task",
+            "from": 1.64,
+            "to": 1.98
+          }
+        ]
+      },
+      {
+        "name": "Claude Sonnet 5.5 (Low, Default Fallback)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 26,
+            "to": 23
+          },
+          {
+            "field": "cost/task",
+            "from": 0.51,
+            "to": 0.63
+          }
+        ]
+      },
+      {
+        "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 55,
+            "to": 52
+          },
+          {
+            "field": "cost/task",
+            "from": 10.02,
+            "to": 12.25
+          }
+        ]
+      },
+      {
+        "name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 31,
+            "to": 28
+          },
+          {
+            "field": "cost/task",
+            "from": 0.78,
+            "to": 0.94
+          }
+        ]
+      },
+      {
+        "name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+        "creator": "Anthropic",
+        "fields": [
+          {
+            "field": "index",
+            "from": 50,
+            "to": 46
+          },
+          {
+            "field": "cost/task",
+            "from": 4.09,
+            "to": 4.96
+          }
+        ]
+      },
+      {
+        "name": "DeepSeek V4.1 Flash 1017 (Max)",
+        "creator": "DeepSeek",
+        "fields": [
+          {
+            "field": "index",
+            "from": 32,
+            "to": 31
+          },
+          {
+            "field": "cost/task",
+            "from": 0.6,
+            "to": 0.69
+          }
+        ]
+      },
+      {
+        "name": "DeepSeek V4.1 Flash 1214 (Max)",
+        "creator": "DeepSeek",
+        "fields": [
+          {
+            "field": "index",
+            "from": 41,
+            "to": 38
+          },
+          {
+            "field": "cost/task",
+            "from": 0.86,
+            "to": 0.97
+          }
+        ]
+      },
+      {
+        "name": "ERNIE 5.5 Flash Preview",
+        "creator": "Baidu",
+        "fields": [
+          {
+            "field": "index",
+            "from": 31,
+            "to": 29
+          },
+          {
+            "field": "cost/task",
+            "from": 1.14,
+            "to": 1.29
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Carbon (High)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "index",
+            "from": 60,
+            "to": 55
+          },
+          {
+            "field": "cost/task",
+            "from": 7.76,
+            "to": 8.8
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Carbon (Low)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "index",
+            "from": 54,
+            "to": 50
+          },
+          {
+            "field": "cost/task",
+            "from": 7.19,
+            "to": 8.01
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Carbon (Medium)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "index",
+            "from": 58,
+            "to": 53
+          },
+          {
+            "field": "cost/task",
+            "from": 6.59,
+            "to": 7.53
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Hydrogen (High)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "index",
+            "from": 51,
+            "to": 47
+          },
+          {
+            "field": "cost/task",
+            "from": 1.87,
+            "to": 2.17
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Hydrogen (Low)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "index",
+            "from": 27,
+            "to": 22
+          },
+          {
+            "field": "cost/task",
+            "from": 0.37,
+            "to": 0.41
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Hydrogen (Medium)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "index",
+            "from": 41,
+            "to": 36
+          },
+          {
+            "field": "cost/task",
+            "from": 0.8,
+            "to": 0.9
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Hydrogen (Xhigh)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "index",
+            "from": 54,
+            "to": 50
+          },
+          {
+            "field": "cost/task",
+            "from": 3.16,
+            "to": 3.61
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Neon (High)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "index",
+            "from": 60,
+            "to": 57
+          },
+          {
+            "field": "cost/task",
+            "from": 3.74,
+            "to": 4.39
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Neon (Low)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "index",
+            "from": 44,
+            "to": 39
+          },
+          {
+            "field": "cost/task",
+            "from": 0.88,
+            "to": 1.02
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Neon (Medium)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "index",
+            "from": 55,
+            "to": 51
+          },
+          {
+            "field": "cost/task",
+            "from": 1.9,
+            "to": 2.18
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Neon (Xhigh)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "index",
+            "from": 62,
+            "to": 59
+          },
+          {
+            "field": "cost/task",
+            "from": 6.44,
+            "to": 7.52
+          }
+        ]
+      },
+      {
+        "name": "GLM-5.3-Flash (Max)",
+        "creator": "Z.ai",
+        "fields": [
+          {
+            "field": "index",
+            "from": 28,
+            "to": 26
+          },
+          {
+            "field": "cost/task",
+            "from": 0.58,
+            "to": 0.81
+          }
+        ]
+      },
+      {
+        "name": "GLM-5.4 (Low)",
+        "creator": "Z.ai",
+        "fields": [
+          {
+            "field": "index",
+            "from": 31,
+            "to": 27
+          },
+          {
+            "field": "cost/task",
+            "from": 2.71,
+            "to": 3.47
+          }
+        ]
+      },
+      {
+        "name": "GLM-5.4 (Max)",
+        "creator": "Z.ai",
+        "fields": [
+          {
+            "field": "index",
+            "from": 42,
+            "to": 37
+          },
+          {
+            "field": "cost/task",
+            "from": 5.08,
+            "to": 6.62
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Luna (High)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 21,
+            "to": 19
+          },
+          {
+            "field": "cost/task",
+            "from": 0.0845,
+            "to": 0.11
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Luna (Low)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 10,
+            "to": 9
+          },
+          {
+            "field": "cost/task",
+            "from": 0.0056,
+            "to": 0.0048
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Luna (Max)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 28,
+            "to": 24
+          },
+          {
+            "field": "cost/task",
+            "from": 0.2,
+            "to": 0.27
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Luna (Medium)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 18,
+            "to": 16
+          },
+          {
+            "field": "cost/task",
+            "from": 0.0459,
+            "to": 0.0524
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Luna (Non-reasoning)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.0985,
+            "to": 0.16
+          }
+        ]
+      },
+      {
+        "name": "GPT-6 Luna (Xhigh)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 23,
+            "to": 21
+          },
+          {
+            "field": "cost/task",
+            "from": 0.14,
+            "to": 0.16
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.1 Terra (High)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 43,
+            "to": 38
+          },
+          {
+            "field": "cost/task",
+            "from": 0.26,
+            "to": 0.31
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.1 Terra (Low)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 29,
+            "to": 25
+          },
+          {
+            "field": "cost/task",
+            "from": 0.0713,
+            "to": 0.0783
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.1 Terra (Max)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 51,
+            "to": 47
+          },
+          {
+            "field": "cost/task",
+            "from": 0.96,
+            "to": 1.08
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.1 Terra (Medium)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 38,
+            "to": 34
+          },
+          {
+            "field": "cost/task",
+            "from": 0.17,
+            "to": 0.2
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.1 Terra (Non-reasoning)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 30,
+            "to": 28
+          },
+          {
+            "field": "cost/task",
+            "from": 0.23,
+            "to": 0.27
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.1 Terra (Xhigh)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 45,
+            "to": 41
+          },
+          {
+            "field": "cost/task",
+            "from": 0.4,
+            "to": 0.46
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.2 Sol (High)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 55,
+            "to": 51
+          },
+          {
+            "field": "cost/task",
+            "from": 0.56,
+            "to": 0.65
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.2 Sol (Low)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 41,
+            "to": 36
+          },
+          {
+            "field": "cost/task",
+            "from": 0.18,
+            "to": 0.22
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.2 Sol (Max)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 57,
+            "to": 54
+          },
+          {
+            "field": "cost/task",
+            "from": 1.01,
+            "to": 1.14
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.2 Sol (Medium)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 52,
+            "to": 48
+          },
+          {
+            "field": "cost/task",
+            "from": 0.41,
+            "to": 0.47
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.2 Sol (Xhigh)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 56,
+            "to": 52
+          },
+          {
+            "field": "cost/task",
+            "from": 0.65,
+            "to": 0.73
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.3 Astra (High)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 61,
+            "to": 58
+          },
+          {
+            "field": "cost/task",
+            "from": 1.95,
+            "to": 2.39
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.3 Astra (Low)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 43,
+            "to": 39
+          },
+          {
+            "field": "cost/task",
+            "from": 0.39,
+            "to": 0.41
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.3 Astra (Max)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 64,
+            "to": 61
+          },
+          {
+            "field": "cost/task",
+            "from": 6.13,
+            "to": 8.06
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.3 Astra (Medium)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 57,
+            "to": 54
+          },
+          {
+            "field": "cost/task",
+            "from": 1.01,
+            "to": 1.2
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.3 Astra (Xhigh)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 62,
+            "to": 59
+          },
+          {
+            "field": "cost/task",
+            "from": 2.74,
+            "to": 3.37
+          }
+        ]
+      },
+      {
+        "name": "Grok 4.7 (High)",
+        "creator": "SpaceXAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 35,
+            "to": 33
+          },
+          {
+            "field": "cost/task",
+            "from": 9.39,
+            "to": 11.31
+          }
+        ]
+      },
+      {
+        "name": "Grok 4.7 (Low)",
+        "creator": "SpaceXAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 31,
+            "to": 28
+          },
+          {
+            "field": "cost/task",
+            "from": 3.72,
+            "to": 4.28
+          }
+        ]
+      },
+      {
+        "name": "Grok 4.7 (Xhigh)",
+        "creator": "SpaceXAI",
+        "fields": [
+          {
+            "field": "index",
+            "from": 35,
+            "to": 34
+          },
+          {
+            "field": "cost/task",
+            "from": 12.43,
+            "to": 14.89
+          }
+        ]
+      },
+      {
+        "name": "Inkling 2 Mini",
+        "creator": "Thinking Machines",
+        "fields": [
+          {
+            "field": "index",
+            "from": 20,
+            "to": 19
+          },
+          {
+            "field": "cost/task",
+            "from": 0.59,
+            "to": 0.71
+          }
+        ]
+      },
+      {
+        "name": "Inkling 2 Small",
+        "creator": "Thinking Machines",
+        "fields": [
+          {
+            "field": "index",
+            "from": 31,
+            "to": 28
+          },
+          {
+            "field": "cost/task",
+            "from": 1.18,
+            "to": 1.37
+          }
+        ]
+      },
+      {
+        "name": "Kimi K3.1 Pro",
+        "creator": "Kimi",
+        "fields": [
+          {
+            "field": "index",
+            "from": 47,
+            "to": 43
+          },
+          {
+            "field": "cost/task",
+            "from": 3.68,
+            "to": 4.59
+          }
+        ]
+      },
+      {
+        "name": "MiMo-V2.6-Pro",
+        "creator": "Xiaomi",
+        "fields": [
+          {
+            "field": "index",
+            "from": 30,
+            "to": 27
+          },
+          {
+            "field": "cost/task",
+            "from": 0.26,
+            "to": 0.32
+          }
+        ]
+      },
+      {
+        "name": "MiniMax-M4 (Low)",
+        "creator": "MiniMax",
+        "fields": [
+          {
+            "field": "index",
+            "from": 40,
+            "to": 37
+          },
+          {
+            "field": "cost/task",
+            "from": 1.32,
+            "to": 1.49
+          }
+        ]
+      },
+      {
+        "name": "MiniMax-M4 (Max)",
+        "creator": "MiniMax",
+        "fields": [
+          {
+            "field": "index",
+            "from": 47,
+            "to": 43
+          },
+          {
+            "field": "cost/task",
+            "from": 1.74,
+            "to": 1.91
+          }
+        ]
+      },
+      {
+        "name": "Mistral 5 Flash (Max)",
+        "creator": "Mistral",
+        "fields": [
+          {
+            "field": "index",
+            "from": 40,
+            "to": 37
+          },
+          {
+            "field": "cost/task",
+            "from": 0.83,
+            "to": 0.99
+          }
+        ]
+      },
+      {
+        "name": "Mistral 5 Nano (Max)",
+        "creator": "Mistral",
+        "fields": [
+          {
+            "field": "index",
+            "from": 36,
+            "to": 33
+          },
+          {
+            "field": "cost/task",
+            "from": 0.48,
+            "to": 0.56
+          }
+        ]
+      },
+      {
+        "name": "Mistral Large 4 (High)",
+        "creator": "Mistral",
+        "fields": [
+          {
+            "field": "index",
+            "from": 26,
+            "to": 24
+          },
+          {
+            "field": "cost/task",
+            "from": 2.06,
+            "to": 2.77
+          }
+        ]
+      },
+      {
+        "name": "Muse Ember 1.1 (Max)",
+        "creator": "Meta",
+        "fields": [
+          {
+            "field": "index",
+            "from": 41,
+            "to": 37
+          },
+          {
+            "field": "cost/task",
+            "from": 0.0773,
+            "to": 0.0882
+          }
+        ]
+      },
+      {
+        "name": "Muse Glimmer (High)",
+        "creator": "Meta",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.15,
+            "to": 0.17
+          }
+        ]
+      },
+      {
+        "name": "Muse Wonder (High)",
+        "creator": "Meta",
+        "fields": [
+          {
+            "field": "index",
+            "from": 41,
+            "to": 36
+          },
+          {
+            "field": "cost/task",
+            "from": 4.56,
+            "to": 5.21
+          }
+        ]
+      },
+      {
+        "name": "Muse Wonder (Max)",
+        "creator": "Meta",
+        "fields": [
+          {
+            "field": "index",
+            "from": 44,
+            "to": 40
+          },
+          {
+            "field": "cost/task",
+            "from": 6.95,
+            "to": 7.83
+          }
+        ]
+      },
+      {
+        "name": "Nemotron 3.5 Super VL",
+        "creator": "NVIDIA",
+        "fields": [
+          {
+            "field": "index",
+            "from": 14,
+            "to": 13
+          },
+          {
+            "field": "cost/task",
+            "from": 0.51,
+            "to": 0.87
+          }
+        ]
+      },
+      {
+        "name": "Qwen4 35B A3B (Non-reasoning)",
+        "creator": "Alibaba",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.65,
+            "to": 0.94
+          }
+        ]
+      },
+      {
+        "name": "Qwen4 35B A3B (Xhigh)",
+        "creator": "Alibaba",
+        "fields": [
+          {
+            "field": "index",
+            "from": 25,
+            "to": 24
+          },
+          {
+            "field": "cost/task",
+            "from": 0.55,
+            "to": 0.71
+          }
+        ]
+      },
+      {
+        "name": "Qwen4 Max",
+        "creator": "Alibaba",
+        "fields": [
+          {
+            "field": "index",
+            "from": 43,
+            "to": 39
+          },
+          {
+            "field": "cost/task",
+            "from": 3.27,
+            "to": 3.72
+          }
+        ]
+      },
+      {
+        "name": "Solar Mini 4.5",
+        "creator": "Upstage",
+        "fields": [
+          {
+            "field": "index",
+            "from": 24,
+            "to": 23
+          },
+          {
+            "field": "cost/task",
+            "from": 1.02,
+            "to": 1.16
+          }
+        ]
+      },
+      {
+        "name": "Step 5",
+        "creator": "StepFun",
+        "fields": [
+          {
+            "field": "index",
+            "from": 40,
+            "to": 36
+          },
+          {
+            "field": "cost/task",
+            "from": 1.48,
+            "to": 1.93
+          }
+        ]
+      },
+      {
+        "name": "Tencent Hy4",
+        "creator": "Tencent",
+        "fields": [
+          {
+            "field": "index",
+            "from": 35,
+            "to": 32
+          },
+          {
+            "field": "cost/task",
+            "from": 1.03,
+            "to": 1.19
+          }
+        ]
+      },
+      {
+        "name": "Tencent Hy4 Flash",
+        "creator": "Tencent",
+        "fields": [
+          {
+            "field": "index",
+            "from": 24,
+            "to": 22
+          },
+          {
+            "field": "cost/task",
+            "from": 0.0562,
+            "to": 0.0675
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "added": [
       {

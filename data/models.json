@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-18T21:57:35.151Z",
+  "fetched_at": "2026-12-19T05:08:22.364Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5.1,
   "attribution": "Data from Artificial Analysis (https://artificialanalysis.ai/). Attribution required.",
-  "count": 91,
+  "count": 92,
   "models": [
     {
       "id": "d17d37b6-218d-4933-a82e-02a44da5d142",
@@ -1027,6 +1027,20 @@
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro"
+    },
+    {
+      "id": "7658b3fe-bf11-42c1-a82b-05166eae1755",
+      "name": "Ling 3.2 Flash",
+      "slug": "ling-3-2-flash",
+      "creator": "InclusionAI",
+      "index": 29,
+      "blended": 0.111,
+      "input": 0.075,
+      "output": 0.22,
+      "task": 1.05,
+      "tps": null,
+      "ttft": null,
+      "url": "https://artificialanalysis.ai/models/ling-3-2-flash"
     },
     {
       "id": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",

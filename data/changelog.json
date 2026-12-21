@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-21",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "name": "Mistral 5 Nano (Max)",
+        "creator": "Mistral",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.56,
+            "to": 0.58
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "added": [
       {

@@ -1,6 +1,37 @@
 [
   {
     "date": "2026-12-22",
+    "added": [
+      {
+        "name": "Kimi K3.2 Flash (Max)",
+        "creator": "Kimi",
+        "index": 43,
+        "blended": 0.525
+      },
+      {
+        "name": "Muse Glimmer 1.5 (Xhigh)",
+        "creator": "Meta",
+        "index": 31,
+        "blended": 0.525
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "name": "SubQ Savant 1.5",
+        "creator": "Subquadratic",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.91,
+            "to": 0.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
     "added": [],
     "removed": [],
     "changed": [

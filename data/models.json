@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-22T13:57:54.990Z",
+  "fetched_at": "2026-12-22T23:03:41.089Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5.1,
   "attribution": "Data from Artificial Analysis (https://artificialanalysis.ai/). Attribution required.",
-  "count": 105,
+  "count": 107,
   "models": [
     {
       "id": "d17d37b6-218d-4933-a82e-02a44da5d142",
@@ -1169,6 +1169,20 @@
       "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro"
     },
     {
+      "id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
+      "name": "Kimi K3.2 Flash (Max)",
+      "slug": "kimi-k3-2-flash",
+      "creator": "Kimi",
+      "index": 43,
+      "blended": 0.525,
+      "input": 0.3,
+      "output": 1.2,
+      "task": 1.54,
+      "tps": null,
+      "ttft": null,
+      "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash"
+    },
+    {
       "id": "7658b3fe-bf11-42c1-a82b-05166eae1755",
       "name": "Ling 3.2 Flash",
       "slug": "ling-3-2-flash",
@@ -1323,6 +1337,20 @@
       "url": "https://artificialanalysis.ai/models/muse-glimmer"
     },
     {
+      "id": "79f4d93a-79c0-45cb-a5b0-7435a23ed35a",
+      "name": "Muse Glimmer 1.5 (Xhigh)",
+      "slug": "muse-glimmer-1-5",
+      "creator": "Meta",
+      "index": 31,
+      "blended": 0.525,
+      "input": 0.3,
+      "output": 1.2,
+      "task": 2.77,
+      "tps": null,
+      "ttft": null,
+      "url": "https://artificialanalysis.ai/models/muse-glimmer-1-5"
+    },
+    {
       "id": "38a98e3d-779b-49ec-b005-230a3a72088a",
       "name": "Muse Wonder (High)",
       "slug": "muse-wonder-high",
@@ -1443,7 +1471,7 @@
       "blended": 0.2,
       "input": 0.1,
       "output": 0.5,
-      "task": 0.91,
+      "task": 0.89,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/subq-savant-1-5"

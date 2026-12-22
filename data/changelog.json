@@ -1,5 +1,138 @@
 [
   {
+    "date": "2026-12-22",
+    "added": [
+      {
+        "name": "Claude Opus 5.6 (High, Default Fallback)",
+        "creator": "Anthropic",
+        "index": 61,
+        "blended": 8
+      },
+      {
+        "name": "Claude Opus 5.6 (Low, Default Fallback)",
+        "creator": "Anthropic",
+        "index": 59,
+        "blended": 8
+      },
+      {
+        "name": "Claude Opus 5.6 (Max, Default Fallback)",
+        "creator": "Anthropic",
+        "index": 65,
+        "blended": 8
+      },
+      {
+        "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+        "creator": "Anthropic",
+        "index": 59,
+        "blended": 8
+      },
+      {
+        "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+        "creator": "Anthropic",
+        "index": 62,
+        "blended": 8
+      },
+      {
+        "name": "Claude Sonnet 5.6 (High, Default Fallback)",
+        "creator": "Anthropic",
+        "index": 54,
+        "blended": 4
+      },
+      {
+        "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+        "creator": "Anthropic",
+        "index": 46,
+        "blended": 4
+      },
+      {
+        "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+        "creator": "Anthropic",
+        "index": 59,
+        "blended": 4
+      },
+      {
+        "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+        "creator": "Anthropic",
+        "index": 49,
+        "blended": 4
+      },
+      {
+        "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+        "creator": "Anthropic",
+        "index": 57,
+        "blended": 4
+      },
+      {
+        "name": "Muse Ember 1.1 (High)",
+        "creator": "Meta",
+        "index": 34,
+        "blended": 0.14
+      },
+      {
+        "name": "Muse Ember 1.1 (Xhigh)",
+        "creator": "Meta",
+        "index": 35,
+        "blended": 0.14
+      },
+      {
+        "name": "SubQ Savant 1.5",
+        "creator": "Subquadratic",
+        "index": 37,
+        "blended": 0.2
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "name": "Beam 1.0",
+        "creator": "Reflection",
+        "fields": [
+          {
+            "field": "blended",
+            "from": 0.6,
+            "to": 0.538
+          },
+          {
+            "field": "input",
+            "from": 0.4,
+            "to": 0.35
+          },
+          {
+            "field": "output",
+            "from": 1.2,
+            "to": 1.1
+          },
+          {
+            "field": "cost/task",
+            "from": 0.41,
+            "to": 0.5
+          }
+        ]
+      },
+      {
+        "name": "Muse Glimmer (High)",
+        "creator": "Meta",
+        "fields": [
+          {
+            "field": "blended",
+            "from": 0.525,
+            "to": 0.578
+          },
+          {
+            "field": "input",
+            "from": 0.3,
+            "to": 0.32
+          },
+          {
+            "field": "output",
+            "from": 1.2,
+            "to": 1.35
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "added": [],
     "removed": [],

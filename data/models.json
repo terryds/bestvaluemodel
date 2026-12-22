@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T00:32:36.891Z",
+  "fetched_at": "2026-12-22T13:57:54.990Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5.1,
@@ -1156,7 +1156,7 @@
     },
     {
       "id": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
-      "name": "Kimi K3.1 Pro",
+      "name": "Kimi K3.1 Pro (Max)",
       "slug": "kimi-k3-1-pro",
       "creator": "Kimi",
       "index": 43,
@@ -1174,10 +1174,10 @@
       "slug": "ling-3-2-flash",
       "creator": "InclusionAI",
       "index": 29,
-      "blended": 0.111,
-      "input": 0.075,
-      "output": 0.22,
-      "task": 1.05,
+      "blended": 0.45,
+      "input": 0.3,
+      "output": 0.9,
+      "task": 4.2,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/ling-3-2-flash"

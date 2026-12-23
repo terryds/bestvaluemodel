@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-23",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "name": "SubQ Savant 1.5",
+        "creator": "Subquadratic",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.89,
+            "to": 0.92
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "added": [
       {

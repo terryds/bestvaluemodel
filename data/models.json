@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T23:03:41.089Z",
+  "fetched_at": "2026-12-23T22:54:33.602Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5.1,
@@ -1471,7 +1471,7 @@
       "blended": 0.2,
       "input": 0.1,
       "output": 0.5,
-      "task": 0.89,
+      "task": 0.92,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/subq-savant-1-5"

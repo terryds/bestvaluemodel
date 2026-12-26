@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T06:00:09.030Z",
+  "fetched_at": "2026-12-26T21:47:33.431Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5.1,
@@ -29,7 +29,7 @@
       "blended": 0.538,
       "input": 0.35,
       "output": 1.1,
-      "task": 0.5,
+      "task": 0.39,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/reflection-beam"
@@ -505,7 +505,7 @@
       "blended": 0.493,
       "input": 0.28,
       "output": 1.13,
-      "task": 1.15,
+      "task": 0.79,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/ernie-5-5-flash"
@@ -645,7 +645,7 @@
       "blended": 6,
       "input": 3,
       "output": 15,
-      "task": 2.18,
+      "task": 3.58,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/gemini-4-neon-medium"
@@ -659,7 +659,7 @@
       "blended": 6,
       "input": 3,
       "output": 15,
-      "task": 7.54,
+      "task": 10.81,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/gemini-4-neon"
@@ -687,7 +687,7 @@
       "blended": 3,
       "input": 1.5,
       "output": 7.5,
-      "task": 0.21,
+      "task": 0.27,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/gemini-helium-low"
@@ -715,7 +715,7 @@
       "blended": 3,
       "input": 1.5,
       "output": 7.5,
-      "task": 0.15,
+      "task": 0.18,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/gemini-helium-minimal"
@@ -743,7 +743,7 @@
       "blended": 0.238,
       "input": 0.15,
       "output": 0.5,
-      "task": 0.81,
+      "task": 1.26,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/glm-5-3-flash"
@@ -757,7 +757,7 @@
       "blended": 2.15,
       "input": 1.4,
       "output": 4.4,
-      "task": 3.43,
+      "task": 8.42,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/glm-5-4-low"
@@ -771,7 +771,7 @@
       "blended": 2.15,
       "input": 1.4,
       "output": 4.4,
-      "task": 6.57,
+      "task": 9.25,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/glm-5-4"
@@ -1205,7 +1205,7 @@
       "blended": 0.45,
       "input": 0.3,
       "output": 0.9,
-      "task": 4.06,
+      "task": 6.25,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/ling-3-2-flash"
@@ -1289,7 +1289,7 @@
       "blended": 1.05,
       "input": 0.7,
       "output": 2.1,
-      "task": 2.77,
+      "task": 1.79,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/mistral-large-4"
@@ -1401,7 +1401,7 @@
       "blended": 0.238,
       "input": 0.15,
       "output": 0.5,
-      "task": 0.88,
+      "task": 0.7,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/nemotron-3-5-super-vl"
@@ -1415,7 +1415,7 @@
       "blended": 0.135,
       "input": 0.06,
       "output": 0.36,
-      "task": 0.93,
+      "task": 0.25,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b-non-reasoning"
@@ -1429,7 +1429,7 @@
       "blended": 0.135,
       "input": 0.06,
       "output": 0.36,
-      "task": 0.69,
+      "task": 0.24,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
@@ -1443,7 +1443,7 @@
       "blended": 2.25,
       "input": 1.5,
       "output": 4.5,
-      "task": 3.65,
+      "task": 2.38,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/qwen4-max"

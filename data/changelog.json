@@ -1,5 +1,177 @@
 [
   {
+    "date": "2026-12-26",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "name": "Beam 1.0",
+        "creator": "Reflection",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.5,
+            "to": 0.39
+          }
+        ]
+      },
+      {
+        "name": "ERNIE 5.5 Flash Preview",
+        "creator": "Baidu",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 1.15,
+            "to": 0.79
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Neon (Medium)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 2.18,
+            "to": 3.58
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Neon (Xhigh)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 7.54,
+            "to": 10.81
+          }
+        ]
+      },
+      {
+        "name": "Gemini Helium (Low)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.21,
+            "to": 0.27
+          }
+        ]
+      },
+      {
+        "name": "Gemini Helium (Minimal)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.15,
+            "to": 0.18
+          }
+        ]
+      },
+      {
+        "name": "GLM-5.3-Flash (Max)",
+        "creator": "Z.ai",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.81,
+            "to": 1.26
+          }
+        ]
+      },
+      {
+        "name": "GLM-5.4 (Low)",
+        "creator": "Z.ai",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 3.43,
+            "to": 8.42
+          }
+        ]
+      },
+      {
+        "name": "GLM-5.4 (Max)",
+        "creator": "Z.ai",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 6.57,
+            "to": 9.25
+          }
+        ]
+      },
+      {
+        "name": "Ling 3.2 Flash",
+        "creator": "InclusionAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 4.06,
+            "to": 6.25
+          }
+        ]
+      },
+      {
+        "name": "Mistral Large 4 (High)",
+        "creator": "Mistral",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 2.77,
+            "to": 1.79
+          }
+        ]
+      },
+      {
+        "name": "Nemotron 3.5 Super VL",
+        "creator": "NVIDIA",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.88,
+            "to": 0.7
+          }
+        ]
+      },
+      {
+        "name": "Qwen4 35B A3B (Non-reasoning)",
+        "creator": "Alibaba",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.93,
+            "to": 0.25
+          }
+        ]
+      },
+      {
+        "name": "Qwen4 35B A3B (Xhigh)",
+        "creator": "Alibaba",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.69,
+            "to": 0.24
+          }
+        ]
+      },
+      {
+        "name": "Qwen4 Max",
+        "creator": "Alibaba",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 3.65,
+            "to": 2.38
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "added": [
       {

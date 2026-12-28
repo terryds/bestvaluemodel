@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-26T21:47:33.431Z",
+  "fetched_at": "2026-12-28T22:25:30.576Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5.1,
   "attribution": "Data from Artificial Analysis (https://artificialanalysis.ai/). Attribution required.",
-  "count": 108,
+  "count": 109,
   "models": [
     {
       "id": "d17d37b6-218d-4933-a82e-02a44da5d142",
@@ -26,10 +26,10 @@
       "slug": "reflection-beam",
       "creator": "Reflection",
       "index": 15,
-      "blended": 0.538,
-      "input": 0.35,
+      "blended": 0.523,
+      "input": 0.33,
       "output": 1.1,
-      "task": 0.39,
+      "task": 0.38,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/reflection-beam"
@@ -481,6 +481,20 @@
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1214-high"
+    },
+    {
+      "id": "331ed8b8-a684-44db-a1a3-019686db1dda",
+      "name": "DeepSeek V4.1 Flash 1214 (Low)",
+      "slug": "deepseek-v4-1-flash-low",
+      "creator": "DeepSeek",
+      "index": 35,
+      "blended": 0.525,
+      "input": 0.3,
+      "output": 1.2,
+      "task": 0.77,
+      "tps": null,
+      "ttft": null,
+      "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-low"
     },
     {
       "id": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",

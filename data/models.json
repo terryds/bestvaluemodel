@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-28T22:25:30.576Z",
+  "fetched_at": "2026-12-29T07:02:51.971Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5.1,
   "attribution": "Data from Artificial Analysis (https://artificialanalysis.ai/). Attribution required.",
-  "count": 109,
+  "count": 115,
   "models": [
     {
       "id": "d17d37b6-218d-4933-a82e-02a44da5d142",
@@ -509,6 +509,20 @@
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
+    },
+    {
+      "id": "24b0b301-21de-4a84-804a-00634d169703",
+      "name": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
+      "slug": "deepseek-v4-1-flash-non-reasoning",
+      "creator": "DeepSeek",
+      "index": 25,
+      "blended": 0.525,
+      "input": 0.3,
+      "output": 1.2,
+      "task": 0.72,
+      "tps": null,
+      "ttft": null,
+      "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-non-reasoning"
     },
     {
       "id": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
@@ -1197,6 +1211,34 @@
       "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro"
     },
     {
+      "id": "8bcfc967-af28-48bc-b5a7-1ac3cc693d6e",
+      "name": "Kimi K3.2 Flash (High)",
+      "slug": "kimi-k3-2-flash-high",
+      "creator": "Kimi",
+      "index": 39,
+      "blended": 0.525,
+      "input": 0.3,
+      "output": 1.2,
+      "task": 0.8,
+      "tps": null,
+      "ttft": null,
+      "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash-high"
+    },
+    {
+      "id": "02b01c84-c06e-4906-b3c7-648445538cad",
+      "name": "Kimi K3.2 Flash (Low)",
+      "slug": "kimi-k3-2-flash-low",
+      "creator": "Kimi",
+      "index": 28,
+      "blended": 0.525,
+      "input": 0.3,
+      "output": 1.2,
+      "task": 0.35,
+      "tps": null,
+      "ttft": null,
+      "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash-low"
+    },
+    {
       "id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
       "name": "Kimi K3.2 Flash (Max)",
       "slug": "kimi-k3-2-flash",
@@ -1211,6 +1253,34 @@
       "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash"
     },
     {
+      "id": "7a3ce728-c809-4c53-a207-720d0a24c114",
+      "name": "Kimi K3.2 Flash (Medium)",
+      "slug": "kimi-k3-2-flash-medium",
+      "creator": "Kimi",
+      "index": 33,
+      "blended": 0.525,
+      "input": 0.3,
+      "output": 1.2,
+      "task": 0.59,
+      "tps": null,
+      "ttft": null,
+      "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash-medium"
+    },
+    {
+      "id": "b36a1ebd-b5f3-439c-acd6-1384171db8ed",
+      "name": "Kimi K3.2 Flash (Xhigh)",
+      "slug": "kimi-k3-2-flash-xhigh",
+      "creator": "Kimi",
+      "index": 41,
+      "blended": 0.525,
+      "input": 0.3,
+      "output": 1.2,
+      "task": 0.96,
+      "tps": null,
+      "ttft": null,
+      "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash-xhigh"
+    },
+    {
       "id": "7658b3fe-bf11-42c1-a82b-05166eae1755",
       "name": "Ling 3.2 Flash",
       "slug": "ling-3-2-flash",
@@ -1223,6 +1293,20 @@
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/ling-3-2-flash"
+    },
+    {
+      "id": "883e83b3-b4f0-4045-9f0b-5a98405cb38e",
+      "name": "Ling 3.3 Flash",
+      "slug": "ling-3-3-flash",
+      "creator": "InclusionAI",
+      "index": 41,
+      "blended": 0.612,
+      "input": 0.35,
+      "output": 1.4,
+      "task": 4.58,
+      "tps": null,
+      "ttft": null,
+      "url": "https://artificialanalysis.ai/models/ling-3-3-flash"
     },
     {
       "id": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",

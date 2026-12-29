@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-29",
+    "added": [
+      {
+        "name": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
+        "creator": "DeepSeek",
+        "index": 25,
+        "blended": 0.525
+      },
+      {
+        "name": "Kimi K3.2 Flash (High)",
+        "creator": "Kimi",
+        "index": 39,
+        "blended": 0.525
+      },
+      {
+        "name": "Kimi K3.2 Flash (Low)",
+        "creator": "Kimi",
+        "index": 28,
+        "blended": 0.525
+      },
+      {
+        "name": "Kimi K3.2 Flash (Medium)",
+        "creator": "Kimi",
+        "index": 33,
+        "blended": 0.525
+      },
+      {
+        "name": "Kimi K3.2 Flash (Xhigh)",
+        "creator": "Kimi",
+        "index": 41,
+        "blended": 0.525
+      },
+      {
+        "name": "Ling 3.3 Flash",
+        "creator": "InclusionAI",
+        "index": 41,
+        "blended": 0.612
+      }
+    ],
+    "removed": [],
+    "changed": []
+  },
+  {
     "date": "2026-12-28",
     "added": [
       {

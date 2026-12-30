@@ -1,5 +1,166 @@
 [
   {
+    "date": "2026-12-30",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "name": "Gemini 4 Carbon (High)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 8.75,
+            "to": 8.74
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Carbon (Medium)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 7.45,
+            "to": 7.44
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Hydrogen (Xhigh)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 3.74,
+            "to": 3.72
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Neon (Xhigh)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 10.81,
+            "to": 10.79
+          }
+        ]
+      },
+      {
+        "name": "Gemini Helium (Xhigh)",
+        "creator": "Google",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 3.8,
+            "to": 3.78
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.3 Astra (High)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 2.39,
+            "to": 2.4
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.3 Astra (Max)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 8.71,
+            "to": 9.33
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.3 Astra (Persistent)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 30.53,
+            "to": 32.18
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.3 Astra (Xhigh)",
+        "creator": "OpenAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 3.38,
+            "to": 3.39
+          }
+        ]
+      },
+      {
+        "name": "Kimi K3.2 Flash (High)",
+        "creator": "Kimi",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.8,
+            "to": 0.55
+          }
+        ]
+      },
+      {
+        "name": "Kimi K3.2 Flash (Low)",
+        "creator": "Kimi",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.35,
+            "to": 0.24
+          }
+        ]
+      },
+      {
+        "name": "Kimi K3.2 Flash (Max)",
+        "creator": "Kimi",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 1.64,
+            "to": 1.13
+          }
+        ]
+      },
+      {
+        "name": "Kimi K3.2 Flash (Medium)",
+        "creator": "Kimi",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.59,
+            "to": 0.4
+          }
+        ]
+      },
+      {
+        "name": "Kimi K3.2 Flash (Xhigh)",
+        "creator": "Kimi",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 0.96,
+            "to": 0.67
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "added": [
       {
@@ -16231,73 +16392,5 @@
     ],
     "removed": [],
     "changed": []
-  },
-  {
-    "date": "2026-09-25",
-    "added": [
-      {
-        "name": "DeepSeek V4.1 Flash (Non-Reasoning)",
-        "creator": "DeepSeek",
-        "index": 24.7,
-        "blended": 0.525
-      },
-      {
-        "name": "GLM-5.3 (low)",
-        "creator": "Z AI",
-        "index": 34.3,
-        "blended": 2.15
-      }
-    ],
-    "removed": [],
-    "changed": [
-      {
-        "name": "Apodex 1.1",
-        "creator": "Apodex",
-        "fields": [
-          {
-            "field": "index",
-            "from": 30.4,
-            "to": 26.4
-          }
-        ]
-      },
-      {
-        "name": "Gemma 4 26B A4B (Reasoning)",
-        "creator": "Google",
-        "fields": [
-          {
-            "field": "blended",
-            "from": 0.16,
-            "to": 0.168
-          },
-          {
-            "field": "output",
-            "from": 0.34,
-            "to": 0.37
-          }
-        ]
-      },
-      {
-        "name": "Muse Glimmer (high)",
-        "creator": "Meta",
-        "fields": [
-          {
-            "field": "blended",
-            "from": 0.637,
-            "to": 0.581
-          },
-          {
-            "field": "input",
-            "from": 0.35,
-            "to": 0.325
-          },
-          {
-            "field": "output",
-            "from": 1.5,
-            "to": 1.35
-          }
-        ]
-      }
-    ]
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T07:02:51.971Z",
+  "fetched_at": "2026-12-30T23:41:12.032Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5.1,
@@ -547,7 +547,7 @@
       "blended": 8,
       "input": 4,
       "output": 20,
-      "task": 8.75,
+      "task": 8.74,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/gemini-4-carbon"
@@ -575,7 +575,7 @@
       "blended": 8,
       "input": 4,
       "output": 20,
-      "task": 7.45,
+      "task": 7.44,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/gemini-4-carbon-medium"
@@ -631,7 +631,7 @@
       "blended": 3,
       "input": 1.5,
       "output": 7.5,
-      "task": 3.74,
+      "task": 3.72,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
@@ -687,7 +687,7 @@
       "blended": 6,
       "input": 3,
       "output": 15,
-      "task": 10.81,
+      "task": 10.79,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/gemini-4-neon"
@@ -757,7 +757,7 @@
       "blended": 3,
       "input": 1.5,
       "output": 7.5,
-      "task": 3.8,
+      "task": 3.78,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/gemini-helium"
@@ -1051,7 +1051,7 @@
       "blended": 16,
       "input": 8,
       "output": 40,
-      "task": 2.39,
+      "task": 2.4,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/gpt-6-3-astra-high"
@@ -1079,7 +1079,7 @@
       "blended": 16,
       "input": 8,
       "output": 40,
-      "task": 8.71,
+      "task": 9.33,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/gpt-6-3-astra"
@@ -1107,7 +1107,7 @@
       "blended": 16,
       "input": 8,
       "output": 40,
-      "task": 30.53,
+      "task": 32.18,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/gpt-6-3-astra-persistent"
@@ -1121,7 +1121,7 @@
       "blended": 16,
       "input": 8,
       "output": 40,
-      "task": 3.38,
+      "task": 3.39,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/gpt-6-3-astra-xhigh"
@@ -1219,7 +1219,7 @@
       "blended": 0.525,
       "input": 0.3,
       "output": 1.2,
-      "task": 0.8,
+      "task": 0.55,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash-high"
@@ -1233,7 +1233,7 @@
       "blended": 0.525,
       "input": 0.3,
       "output": 1.2,
-      "task": 0.35,
+      "task": 0.24,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash-low"
@@ -1247,7 +1247,7 @@
       "blended": 0.525,
       "input": 0.3,
       "output": 1.2,
-      "task": 1.64,
+      "task": 1.13,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash"
@@ -1261,7 +1261,7 @@
       "blended": 0.525,
       "input": 0.3,
       "output": 1.2,
-      "task": 0.59,
+      "task": 0.4,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash-medium"
@@ -1275,7 +1275,7 @@
       "blended": 0.525,
       "input": 0.3,
       "output": 1.2,
-      "task": 0.96,
+      "task": 0.67,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash-xhigh"

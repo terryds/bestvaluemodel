@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T23:41:12.032Z",
+  "fetched_at": "2026-12-31T06:16:37.965Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5.1,
@@ -1135,7 +1135,7 @@
       "blended": 3,
       "input": 2,
       "output": 6,
-      "task": 13.13,
+      "task": 11.6,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/grok-4-7-high"
@@ -1149,7 +1149,7 @@
       "blended": 3,
       "input": 2,
       "output": 6,
-      "task": 4.38,
+      "task": 4.28,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/grok-4-7-low"
@@ -1163,7 +1163,7 @@
       "blended": 3,
       "input": 2,
       "output": 6,
-      "task": 16.07,
+      "task": 14.48,
       "tps": null,
       "ttft": null,
       "url": "https://artificialanalysis.ai/models/grok-4-7"

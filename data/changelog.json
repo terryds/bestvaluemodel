@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-31",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "name": "Grok 4.7 (High)",
+        "creator": "SpaceXAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 13.13,
+            "to": 11.6
+          }
+        ]
+      },
+      {
+        "name": "Grok 4.7 (Low)",
+        "creator": "SpaceXAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 4.38,
+            "to": 4.28
+          }
+        ]
+      },
+      {
+        "name": "Grok 4.7 (Xhigh)",
+        "creator": "SpaceXAI",
+        "fields": [
+          {
+            "field": "cost/task",
+            "from": 16.07,
+            "to": 14.48
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "added": [],
     "removed": [],
@@ -16379,18 +16419,5 @@
         ]
       }
     ]
-  },
-  {
-    "date": "2026-09-27",
-    "added": [
-      {
-        "name": "MiMo-V2.6-Flash",
-        "creator": "Xiaomi",
-        "index": 37.9,
-        "blended": 0.175
-      }
-    ],
-    "removed": [],
-    "changed": []
   }
 ]
